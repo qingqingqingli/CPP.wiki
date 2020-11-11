@@ -26,32 +26,32 @@ revealed or set directly but only via methods (```member functions```).
 which is automatically called whenever a new object of that class comes into
 being.
 
-This like having a default value for a variable type that a variable is
+- This like having a default value for a variable type that a variable is
 initialized to when it is created prior to being set. However, as objects have
 member functions (```methods```) as well as member variables, this has
 been generalised into a method call that can do a lot more than just set a
 default value.
 
-There is a corresponding method (```a 'destructor'```) which is
+- There is a corresponding method (```a 'destructor'```) which is
 called when an object is disposed of and is typically used for clearing up.
 
 * **Same name, different function**. Different functions can have the same name
 provided they are distinguished by their parameter types. This is useful in
 procedural languages but is almost vital in OOP languages.
 
-Classes may come with functions that take objects of the class as parameters
+- Classes may come with functions that take objects of the class as parameters
 (```as well as member functions embedded in the class```). It's likely that
 there will be a duplication of popular function names between classes from
 different programmers.
 
-In OOP, this ability to have multiple functions with the same name is called
+- In OOP, this ability to have multiple functions with the same name is called
 'overloading'.
 
 * **Derived classes**. If one requires a class which like a class one already
 has but requires extra features then one can derive a class from an existing
 class.
 
-The derived class has all the externally visible methods & member variables the
+- The derived class has all the externally visible methods & member variables the
 base class it was derived from had (```and, optionally, some of the hidden ones```)
 plus whatever extras are put in.
 
