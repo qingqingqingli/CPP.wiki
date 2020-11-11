@@ -4,8 +4,9 @@
 
 ### stdio streams
 
-* Streams acts as an intermediaries between the programs and the actual IO devices,
-in such the way that frees the programmers from handling the actual devices
+* Streams acts as an intermediaries between the programs and the actual IO
+devices, in such the way that frees the programmers from handling the actual
+devices
 
 ### class & instance
 
