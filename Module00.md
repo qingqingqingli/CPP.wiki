@@ -19,8 +19,7 @@ blueprint for creating objects
 
 > An example of class ([source link](https://www.w3schools.com/cpp/cpp_classes.asp))
 
-[![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)]
-(https://github.com/qingqingqingli/CPP/wiki/Module00)
+[![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### member attributes & member functions
 
@@ -29,11 +28,9 @@ prototype within the class definition like any other variable. It operates on
 any object of the class of which it is a member, and has access to all the
 members of a class for that object.
 
-> An example of class and member functions ([source link]
-(https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
+> An example of class and member functions ([source link](https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
 
-[![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)]
-(https://github.com/qingqingqingli/CPP/wiki/Module00)
+[![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### this pointer
 
@@ -55,11 +52,9 @@ allocated separately for const data member. It is folded in the symbol table due
 to which we need to initialize it. it is also a copy constructor. We don't need
 to call the assignment operator which means we are avoiding one extra operation
 
-> An example of initialization of non-static const data member ([source link]
-(https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
+> An example of initialization of non-static const data member ([source link](https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
 
-[![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)]
-(https://github.com/qingqingqingli/CPP/wiki/Module00)
+[![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### const
 
@@ -79,7 +74,5 @@ by the program
 ### pointers to members
 
 ## Resources
-* [Stream IO and File IO]
-(https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
-* [The C++ 'const' Declaration: Why & How]
-(http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
+* [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
+* [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
