@@ -47,9 +47,13 @@ list followed by a colon
 
 * const data members must be initialized using Initializer List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
 
+> An example of initialization of non-static const data member ([source link](https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
+
 [![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### const
+
+* Variables declared with 'const' added become constants and cannot be altered by the program
 
 ### encapsulation
 
@@ -65,3 +69,4 @@ list followed by a colon
 
 ## Resources
 * [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
+* [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
