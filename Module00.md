@@ -1,6 +1,11 @@
 ### namespaces
 
+* namespaces provides a method for preventing name conflicts in large projects
+
 ### stdio streams
+
+* Streams acts as an intermediaries between the programs and the actual IO devices,
+in such the way that frees the programmers from handling the actual devices
 
 ### class & instance
 
@@ -23,3 +28,6 @@
 ### non member attributes & non member functions
 
 ### pointers to members
+
+### Resources
+* https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html
