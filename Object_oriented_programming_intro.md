@@ -1,10 +1,14 @@
-### Common programming paradigm / style
+### Programming styles
 - Procedural oriented programming (C)
-	- Test
+
 - Object oriented programming (C++, Java, Python, Ruby, C#)
-- Functional programming
+
+- Functional programming (Javascript, Clojure, Haskell)
+	- It focuses on pure mathematical functions and immutable data
+
 - Logical programming
-- Database programming
+
+- Database programming (SQL)
 
 
 ### What Object Oriented Programming (OOP) is
