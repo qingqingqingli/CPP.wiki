@@ -18,11 +18,11 @@ mathematical functions and immutable data
 one if effectively telling the data what to do to itself. In some situations,
 it is closer to reality than giving the data to a command to process
 
-* **Data hiding**. Just like functions can have local variables not visible to
+**Data hiding**. Just like functions can have local variables not visible to
 the rest of the program, so can objects. This is for storing data that is not
 revealed or set directly but only via methods (```member functions```).
 
-* **Automatic initialisation**. A class can have a method (```a 'constructor'```)
+**Automatic initialisation**. A class can have a method (```a 'constructor'```)
 which is automatically called whenever a new object of that class comes into
 being.
 
@@ -35,7 +35,7 @@ default value.
 - There is a corresponding method (```a 'destructor'```) which is
 called when an object is disposed of and is typically used for clearing up.
 
-* **Same name, different function**. Different functions can have the same name
+**Same name, different function**. Different functions can have the same name
 provided they are distinguished by their parameter types. This is useful in
 procedural languages but is almost vital in OOP languages.
 
@@ -47,7 +47,7 @@ different programmers.
 - In OOP, this ability to have multiple functions with the same name is called
 'overloading'.
 
-* **Derived classes**. If one requires a class which like a class one already
+**Derived classes**. If one requires a class which like a class one already
 has but requires extra features then one can derive a class from an existing
 class.
 
