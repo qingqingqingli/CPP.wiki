@@ -10,9 +10,7 @@ devices
 
 ### class & instance
 
-* C++ is an object-oriented programming language. Everything in C++ is
-associated with classes and objects, along with its attributes(variables) and
-methods(functions)
+* C++ is an object-oriented programming language. An object is created from a class. Everything in C++ is associated with classes and objects, along with its attributes(variables) and methods(functions)
 
 * A class is a user-defined data type. It works as an object constructor, or a
 blueprint for creating objects
@@ -20,6 +18,13 @@ blueprint for creating objects
 [![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### member attributes & member functions
+
+* A member function of a class is a function that has its definition or its prototype
+within the class definition like any other variable. It operates on any object
+of the class of which it is a member, and has access to all the members of a class
+for that object.
+
+[![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### this
 
