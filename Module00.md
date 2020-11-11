@@ -24,6 +24,7 @@ within the class definition like any other variable. It operates on any object
 of the class of which it is a member, and has access to all the members of a class
 for that object.
 
+> An example of class and member functions([source link](https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
 [![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### this
