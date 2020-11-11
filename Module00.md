@@ -30,9 +30,24 @@ for that object.
 
 [![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
-### this
+### this pointer
 
-### init list
+* In C++, each object gets its own copy of data members and all objects share a
+single copy of member functions
+
+* One member function only has one copy and is used by multiple objects, how are
+the proper data members accessed and updated? The compiler supplies an implicit
+pointer along with the names of the functions as 'this'
+
+### initializer list
+
+* Initializer List is used in initializing the data members of a class. The list
+of members to be initialized is indicated with constructor as a comma-separated
+list followed by a colon
+
+* const data members must be initialized using Initializer List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
+
+[![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### const
 
