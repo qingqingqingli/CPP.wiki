@@ -18,3 +18,5 @@ mathematical functions and immutable data
 one if effectively telling the data what to do to itself. In some situations,
 it is closer to reality than giving the data to a command to process
 
+## Resources
+* [What is Object Oriented Programming? (Without the Hype)](http://duramecho.com/ComputerInformation/WhatIsObjectOrientedProgramming.html)
