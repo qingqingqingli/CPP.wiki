@@ -27,10 +27,8 @@ called when an object is disposed of and is typically used for clearing up.
 
 **Same name, different function**. Different functions can have the same name
 provided they are distinguished by their parameter types. This is useful in
-procedural languages but is almost vital in OOP languages.
-
-- In OOP, this ability to have multiple functions with the same name is called
-'overloading'.
+procedural languages but is almost vital in OOP languages. In OOP, this ability
+to have multiple functions with the same name is called ```'overloading'```.
 
 **Derived classes**. If one requires a class which like a class one already
 has but requires extra features then one can derive a class from an existing
