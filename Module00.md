@@ -10,25 +10,30 @@ devices
 
 ### class & instance
 
-* C++ is an object-oriented programming language. An object is created from a class. Everything in C++ is associated with classes and objects, along with its attributes(variables) and methods(functions)
+* C++ is an object-oriented programming language. An object is created from a
+class. Everything in C++ is associated with classes and objects, along with its
+attributes(variables) and methods(functions)
 
 * A class is a user-defined data type. It works as an object constructor, or a
 blueprint for creating objects
 
 > An example of class ([source link](https://www.w3schools.com/cpp/cpp_classes.asp))
 
-[![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+[![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)]
+(https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### member attributes & member functions
 
-* A member function of a class is a function that has its definition or its prototype
-within the class definition like any other variable. It operates on any object
-of the class of which it is a member, and has access to all the members of a class
-for that object.
+* A member function of a class is a function that has its definition or its
+prototype within the class definition like any other variable. It operates on
+any object of the class of which it is a member, and has access to all the
+members of a class for that object.
 
-> An example of class and member functions ([source link](https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
+> An example of class and member functions ([source link]
+(https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
 
-[![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+[![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)]
+(https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### this pointer
 
@@ -45,15 +50,21 @@ pointer along with the names of the functions as 'this'
 of members to be initialized is indicated with constructor as a comma-separated
 list followed by a colon
 
-* const data members must be initialized using Initializer List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
+* const data members must be initialized using Initializer List. No memory is
+allocated separately for const data member. It is folded in the symbol table due
+to which we need to initialize it. it is also a copy constructor. We don't need
+to call the assignment operator which means we are avoiding one extra operation
 
-> An example of initialization of non-static const data member ([source link](https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
+> An example of initialization of non-static const data member ([source link]
+(https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
 
-[![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+[![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)]
+(https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 ### const
 
-* Variables declared with 'const' added become constants and cannot be altered by the program
+* Variables declared with 'const' added become constants and cannot be altered
+by the program
 
 ### encapsulation
 
@@ -68,5 +79,7 @@ list followed by a colon
 ### pointers to members
 
 ## Resources
-* [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
-* [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
+* [Stream IO and File IO]
+(https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
+* [The C++ 'const' Declaration: Why & How]
+(http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
