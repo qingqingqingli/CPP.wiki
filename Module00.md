@@ -31,4 +31,4 @@ devices
 ### pointers to members
 
 ### Resources
-* https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html
+* [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
