@@ -124,23 +124,25 @@ the ```get``` prefix
 
 ``` C
 if (f needs to be virtual)
-  make f a member function of C;
-else if (f is operator>> or operator<<)
-  {
-	make f a non-member function;
-	if (f needs access to non-public members of C)
+   make f a member function of C;
+else if (f is operator>> or
+         operator<<)
+   {
+   make f a non-member function;
+   if (f needs access to non-public members of C)
       make f a friend of C;
-  }
-else if (f needs type conversions on its left-most argument)
-	{
-	make f a non-member function;
-	if (f needs access to non-public members of C)
-		make f a friend of C;
-	}
+   }
+else if (f needs type conversions
+         on its left-most argument)
+   {
+   make f a non-member function;
+   if (f needs access to non-public members of C)
+      make f a friend of C;
+   }
 else if (f can be implemented via C's public interface)
-	make f a non-member function;
+   make f a non-member function;
 else
-	make f a member function of C;
+   make f a member function of C;
 ```
 
 ### pointers to members
