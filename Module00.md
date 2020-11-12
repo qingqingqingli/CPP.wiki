@@ -23,7 +23,6 @@
 * However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator access the specific entity (like ```std::cout```)
 
 ``` C++
-
 int	gl_var = 1;
 int	f(void) {return 2;}
 
@@ -63,7 +62,7 @@ int	main(void){
 
 ```
 
-> result
+> *Result*
 ```shell
 gl_var:			[1]
 f():			[2]
@@ -90,7 +89,6 @@ Muf::f():		[6]
 * Object ```std::endl``` handles newline character on different OS
 
 ```C++
-
 #include <iostream>
 
 int main(void)
@@ -106,7 +104,7 @@ int main(void)
 
 ```
 
-> result
+> *Result*
 ```shell
 Hello World!
 Input a word: xx
@@ -175,7 +173,8 @@ int	main(void) {
 }
 ```
 
-* *result*
+* *Result*
+
 ```shell
 Constructor called
 Destructor called
@@ -267,7 +266,7 @@ int	main(void)
 }
 ```
 
-* *result*
+* *Result*
 
 ```Shell
 Constructor called
@@ -338,7 +337,7 @@ int	main(void)
 }
 ```
 
-* *result*
+* *Result*
 
 ```Shell
 Constructor called
@@ -431,7 +430,7 @@ int main() {
 }
 ```
 
-* *result*
+* *Result*
 
 ```Shell
 this->pi = 3.14
@@ -542,7 +541,7 @@ int	main(void)
 }
 ```
 
-* *result*
+* *Result*
 
 ```Shell
 Constructor called
@@ -680,7 +679,7 @@ int	main(void)
 }
 ```
 
-* *result*
+* *Result*
 
 ```Shell
 Constructor called
