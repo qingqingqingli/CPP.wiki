@@ -64,9 +64,13 @@ by the program
 ### encapsulation
 
 * In Object Oriented Programming, encapsulation is defined as binding together
-the data and the functions that manipulates them.
+the data and the functions that manipulates them
 
-* Encapsulation also leads to data abstration or hiding.
+* Encapsulation also leads to data abstration or hiding
+
+* Encapsulation is a means, not an end. Encapsulation is useful only because it
+yields other things in our software that we care about. In particular, it yields
+flexibility and robustness
 
 > An illustration of encapsulation ([source link](https://www.geeksforgeeks.org/encapsulation-in-c/))
 
@@ -114,6 +118,36 @@ the ```get``` prefix
 
 ### non member attributes & non member functions
 
+* Non member functions always appears outside of a class
+
+> An algorithm on whether to choose member function or non member function
+
+``` C
+if (f needs to be virtual)
+   make f a member function of C;
+else if (f is operator>> or
+         operator<<)
+   {
+	make f a non-member function;
+	if (f needs access to non-public
+		members of C)
+		make f a friend of C;
+   }
+else if (f needs type conversions
+         on its left-most argument)
+   {
+   make f a non-member function;
+   if (f needs access to non-public
+       members of C)
+      make f a friend of C;
+   }
+else if (f can be implemented via C's
+         public interface)
+   make f a non-member function;
+else
+   make f a member function of C;
+```
+
 ### pointers to members
 
 ---
@@ -122,3 +156,4 @@ the ```get``` prefix
 * [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
 * [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
 * [struct vs class in C++](https://blogs.sw.siemens.com/embedded-software/2014/06/02/struct-vs-class-in-c/)
+* [How Non-Member Functions Improve Encapsulation](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197)
