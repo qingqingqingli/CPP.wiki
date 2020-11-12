@@ -1,8 +1,6 @@
 ## Content table
 
 * [namespaces](### namespaces)
-* [stdio streams](### stdio streams)
-* [class & instance](### class & instance)
 
 ### namespaces
 
