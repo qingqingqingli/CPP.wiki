@@ -1,7 +1,7 @@
 ## Content table
 
-* [namespaces](#namespace)
-* [stdio streams](#stdio streams)
+- [namespaces](https://github.com/qingqingqingli/CPP/wiki/Module00#namespaces)
+- [stdio streams](https://github.com/qingqingqingli/CPP/wiki/Module00#stdio-streams)
 
 ### namespaces
 
