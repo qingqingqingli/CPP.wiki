@@ -4,7 +4,7 @@
 - [stdio streams](https://github.com/qingqingqingli/CPP/wiki/Module00#stdio-streams)
 - [class & instance](https://github.com/qingqingqingli/CPP/wiki/Module00#class--instance)
 - [member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#member-attributes--functions)
-- [this pointer (the self keyword)](https://github.com/qingqingqingli/CPP/wiki/Module00#this-pointer-the-self-keyword)
+- [this pointer](https://github.com/qingqingqingli/CPP/wiki/Module00#this-pointer-the-self-keyword)
 - [const](https://github.com/qingqingqingli/CPP/wiki/Module00#const)
 - [visibility](https://github.com/qingqingqingli/CPP/wiki/Module00#visibility)
 - [encapsulation](https://github.com/qingqingqingli/CPP/wiki/Module00#encapsulation)
