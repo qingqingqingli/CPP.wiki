@@ -1,7 +1,7 @@
 ## Content table
 
 * [namespaces](#namespace)
-* [stdio streams](#markdown-header-span-elements)
+* [stdio streams](#stdio streams)
 
 ### namespaces
 
