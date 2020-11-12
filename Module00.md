@@ -166,10 +166,10 @@ Sample::~Sample(void) {
 #include "Sample.class.hpp"
 
 int	main(void) {
-
+	// this line creates an instance & code in constructor will run
 	Sample	instance;
-
 	return (0);
+	// destructor is called when the instance goes out of scope
 }
 ```
 
