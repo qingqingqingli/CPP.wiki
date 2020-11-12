@@ -5,9 +5,11 @@
 * It allows you to group symbols that are related together
 
 * All the entities included in the C++ standard library are
-included in the ```std``` namespace. However, ```using namespace std``` is considered
-bad practice, as it imports the entirety of the ```std``` namespace into the current
-namespace of the program
+included in the ```std``` namespace
+
+* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's
+better to use scope resolution operator access the specific entity (like
+```std::cout```)
 
 ``` C++
 
