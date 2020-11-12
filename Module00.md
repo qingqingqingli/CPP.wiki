@@ -198,7 +198,7 @@ class Sample {
 
 	public:
 
-	int		foo;
+	int	foo;
 
 	Sample(void);
 	~Sample(void);
@@ -243,7 +243,7 @@ void	Sample::bar(void) {
 #include <iostream>
 #include "Sample.class.hpp"
 
-int		main(void)
+int	main(void)
 {
 	Sample	instance;
 
