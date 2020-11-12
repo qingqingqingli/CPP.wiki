@@ -277,7 +277,6 @@ Destructor called
 class Sample {
 
 public:
-
 	//attributes
 	char a1;
 	int a2;
@@ -285,7 +284,6 @@ public:
 
 	Sample(char p1, int p2, float p3);
 	~Sample(void);
-
 };
 
 #endif
