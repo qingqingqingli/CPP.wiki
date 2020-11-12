@@ -74,6 +74,28 @@ the data and the functions that manipulates them.
 
 ### class vs struct
 
+* A class can also contain functions (called ```methods``` in C++)
+
+* The member variables and methods are hidden from the outside world, unless
+their declaration follows a public label
+
+* Special methods (```constructor``` and ```destructor```) in C++. They run automatically when an object (an instance of the class) is created and destroyed
+
+* Operators to work on the new data type can be defined using special methods
+(```member functions```)
+
+* One class can be used as the basis for the definition of another
+(```inheritance```)
+
+* Declaring a variable of the new type (an object) requires just the name of
+the class. The keyword ```class``` is not required
+
+* The default accessibility of member variables and methods is ```private```
+in a class in C++, while it's ```public``` in a struct in C
+
+
+
+
 ### accessors
 
 ### comparisons
@@ -85,3 +107,4 @@ the data and the functions that manipulates them.
 ## Resources
 * [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
 * [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
+* [struct vs class in C++](https://blogs.sw.siemens.com/embedded-software/2014/06/02/struct-vs-class-in-c/)
