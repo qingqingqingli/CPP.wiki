@@ -98,12 +98,19 @@ in a class in C++, while it's ```public``` in a struct in C
 * An accessor is a member function that allows someone to retrieve the contents
 of a protected data member
 
-1) The accessor must have the same type as the returned variable
-2) The accessor does not need to have arguments
-3) A naming convention must exist, and the name of the accessor must begin with
+1. The accessor must have the same type as the returned variable
+2. The accessor does not need to have arguments
+3. A naming convention must exist, and the name of the accessor must begin with
 the ```get``` prefix
 
-### comparisons
+### comparison operators
+
+* Comparison operators are used to compare two values
+
+> A list of comparison operators ([source link](https://www.w3schools.com/cpp/cpp_operators_comparison.asp))
+
+[![comparisons](https://github.com/qingqingqingli/CPP/blob/main/images/comparisons.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+
 
 ### non member attributes & non member functions
 
