@@ -104,7 +104,9 @@ in a class in C++, while it's ```public``` in a struct in C
 
 ### pointers to members
 
-## Resources
+---
+### Resources
+
 * [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
 * [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
 * [struct vs class in C++](https://blogs.sw.siemens.com/embedded-software/2014/06/02/struct-vs-class-in-c/)
