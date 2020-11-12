@@ -570,9 +570,7 @@ Destructor called
 
 ### class vs struct
 
-* A class can also contain functions (called ```methods``` in C++)
-
-* The member variables and methods are hidden from the outside world, unless their declaration follows a public label
+* A class can also contain functions (called ```methods``` in C++). The member variables and methods are hidden from the outside world, unless their declaration follows a public label
 
 * Special methods (```constructor``` and ```destructor```) in C++. They run automatically when an object (an instance of the class) is created and destroyed
 
@@ -582,15 +580,110 @@ Destructor called
 
 * Declaring a variable of the new type (an object) requires just the name of the class. The keyword ```class``` is not required
 
-* The default accessibility of member variables and methods is ```private``` in a class in C++, while it's ```public``` in a struct in C
+* ```struct``` and ```class``` work exactly the same way in C++. The difference is that the default accessibility / scope of member variables and methods is ```private``` in a class, while it's ```public``` in a struct
 
-### accessors
+### accessors (getters)
 
 * An accessor is a member function that allows someone to retrieve the contents of a protected data member
 
 1. The accessor must have the same type as the returned variable
 2. The accessor does not need to have arguments
 3. A naming convention must exist, and the name of the accessor must begin with the ```get``` prefix
+
+* In practice, all attributes of a class are private. Getters are the interface between the user and private attributes, to be sure that the values are always correct.
+
+* They usually have the prefix of ```get``` and ```set```. Getter can only access in the read-only mode and won't alter the content of the class.
+
+> Example of getter
+
+* *Sample.class.hpp*
+
+```C++
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class Sample {
+
+public:
+
+	Sample(void);
+	~Sample(void);
+
+	int		getFoo(void) const;
+	void	setFoo(int v);
+
+private:
+
+	int		_foo;
+
+};
+
+#endif
+```
+
+* *Sample.class.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+Sample::Sample(void) {
+	std::cout << "Constructor called" << std::endl;
+
+	this->setFoo(0);
+	std::cout << "this->getFoo() = " << this->getFoo() << std::endl;
+
+	return;
+}
+
+Sample::~Sample(void) {
+	std::cout << "Destructor called" << std::endl;
+	return;
+}
+
+// grant only read-only access to the attribute
+int		Sample::getFoo(void) const {
+	// return a copy of the _foo attribute
+	return this->_foo;
+}
+
+// this way allows the user to change the _foo attribute
+void	Sample::setFoo(int v) {
+	// don't allow _foo to have a negative value
+	if (v >= 0)
+		this->_foo = v;
+	return;
+}
+```
+
+* *main.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+int	main(void)
+{
+	Sample	instance;
+
+	instance.setFoo(42);
+	std::cout << "instance.getFoo() = " << instance.getFoo() << std::endl;
+	instance.setFoo(-42);
+	std::cout << "instance.getFoo() = " << instance.getFoo() << std::endl;
+
+	return (0);
+}
+```
+
+* *result*
+
+```Shell
+Constructor called
+this->getFoo() = 0
+instance.getFoo() = 42
+instance.getFoo() = 42
+Destructor called
+```
 
 ### comparison operators
 
