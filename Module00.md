@@ -2,6 +2,15 @@
 
 * namespaces provides a method for preventing name conflicts in large projects
 
+``` C++
+namespace	Foo{
+	int 	gl_var = 3;
+	int		f(void) {return 4;}
+}
+
+
+```
+
 ### stdio streams
 
 * Streams acts as an intermediaries between the programs and the actual IO
