@@ -793,7 +793,7 @@ int	main(void)
 }
 ```
 
-* *result*
+* *Result*
 
 ```Shell
 Constructor called
