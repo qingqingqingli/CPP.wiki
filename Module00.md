@@ -3,7 +3,7 @@
 * namespaces provides a method for preventing name conflicts in large projects.
 It allows you to group symbols that are related together
 
-* All the entities included in the C++ standard library are
+* All the entities included in the ```C++ standard library``` are
 included in the ```std``` namespace
 
 * However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's
@@ -75,6 +75,10 @@ Muf::f():		[6]
 devices, in such the way that frees the programmers from handling the actual
 devices
 
+* ```<<``` ```>>``` redirects the flow to a stream (like ```std::cout```)
+
+* Object ```std::endl``` handles newline character on different OS
+
 ```C++
 
 #include <iostream>
@@ -90,6 +94,12 @@ int main(void)
 	return 0;
 }
 
+```
+
+```shell
+Hello World!
+Input a word: xx
+You entered: [xx]
 ```
 
 ### class & instance
