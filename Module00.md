@@ -4,6 +4,11 @@
 
 * It allows you to group symbols that are related together
 
+* All the entities included in the C++ standard library are
+included in the ```std``` namespace. However, ```using namespace std``` is considered
+bad practice, as it imports the entirety of the ```std``` namespace into the current
+namespace of the program
+
 ``` C++
 
 int	gl_var = 1;
@@ -23,7 +28,7 @@ namespace	Bar {
 // :: scope resolution operator
 namespace 	Muf = Bar;
 
-int		main(void){
+int	main(void){
 	printf("gl_var:			[%d]\n", gl_var);
 	printf("f():			[%d]\n\n", f());
 
@@ -68,6 +73,23 @@ Muf::f():		[6]
 * Streams acts as an intermediaries between the programs and the actual IO
 devices, in such the way that frees the programmers from handling the actual
 devices
+
+```C++
+
+#include <iostream>
+
+int main(void)
+{
+	char buff[512];
+
+	std::cout << "Hello World!" << std::endl;
+	std::cout << "Input a word: ";
+	std::cin >> buff;
+	std::cout << "You entered: [" << buff << "]" << std::endl;
+	return 0;
+}
+
+```
 
 ### class & instance
 
