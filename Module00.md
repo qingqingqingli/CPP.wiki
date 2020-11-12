@@ -9,7 +9,7 @@
 - [visibility](https://github.com/qingqingqingli/CPP/wiki/Module00#visibility)
 - [encapsulation](https://github.com/qingqingqingli/CPP/wiki/Module00#encapsulation)
 - [class vs struct](https://github.com/qingqingqingli/CPP/wiki/Module00#class-vs-struct)
-- [accessors](https://github.com/qingqingqingli/CPP/wiki/Module00#accessors)
+- [accessors](https://github.com/qingqingqingli/CPP/wiki/Module00#accessors-getters)
 - [non member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#non-member-attributes--functions)
 - [pointers to members](https://github.com/qingqingqingli/CPP/wiki/Module00#pointers-to-members)
 
