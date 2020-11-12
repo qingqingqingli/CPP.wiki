@@ -119,11 +119,7 @@ allocation and initialization for objects. Destruction may involve cleanup and
 deallocation of memory for objects. A constructor and destructor does not have
 a return type
 
-> An example of class ([source link](https://www.w3schools.com/cpp/cpp_classes.asp))
-
-[![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
-
-> Another example of Class
+> An example of Class
 
 * Sample.class.hpp
 
@@ -154,7 +150,7 @@ Sample::Sample(void) {
 }
 
 Sample::~Sample(void) {
-	std::cout << "Deconstructor called" << std::endl;
+	std::cout << "Destructor called" << std::endl;
 	return ;
 }
 ```
@@ -170,6 +166,12 @@ int	main(void) {
 
 	return (0);
 }
+```
+
+* result
+```shell
+Constructor called
+Destructor called
 
 ```
 
