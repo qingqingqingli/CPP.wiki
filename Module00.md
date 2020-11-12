@@ -120,7 +120,8 @@ the ```get``` prefix
 
 * Non member functions always appears outside of a class
 
-> An algorithm on whether to choose member function or non member function
+> An algorithm on whether to choose member function or non member function, created
+by Scott Meyers ([source link](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197))
 
 ``` C
 if (f needs to be virtual)
