@@ -260,16 +260,81 @@ Member function bar called
 Destructor called
 ```
 
-
-### initializer list
+### initialization list
 
 * Initializer List is used in initializing the data members of a class. The list of members to be initialized is indicated with constructor as a comma-separated list followed by a colon
 
 * const data members must be initialized using Initializer List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
 
-> An example of initialization of non-static const data member ([source link](https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
+> Example of initialization list
 
-[![init_list](https://github.com/qingqingqingli/CPP/blob/main/images/init_list.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+* *Sample.class.hpp*
+
+```C++
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class Sample {
+
+public:
+
+	//attributes
+	char a1;
+	int a2;
+	float a3;
+
+	Sample(char p1, int p2, float p3);
+	~Sample(void);
+
+};
+
+#endif
+```
+
+* *Sample.class.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+//initialise the attributes in a class
+Sample::Sample(char p1, int p2, float p3) : a1(p1), a2(p2), a3(p3)
+{
+	std::cout << "Constructor called" << std::endl;
+	std::cout << "this->a1 = " << this->a1 << std::endl;
+	std::cout << "this->a2 = " << this->a2 << std::endl;
+	std::cout << "this->a3 = " << this->a3 << std::endl;
+}
+
+Sample::~Sample(void) {
+	std::cout << "Destructor called" << std::endl;
+	return;
+}
+```
+
+* *main.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+int	main(void)
+{
+	Sample	instance('a', 42, 4.2f);
+
+	return (0);
+}
+```
+
+* *result*
+
+```Shell
+Constructor called
+this->a1 = a
+this->a2 = 42
+this->a3 = 4.2
+Destructor called
+```
 
 ### const
 
