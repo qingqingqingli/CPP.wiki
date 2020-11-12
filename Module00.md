@@ -176,13 +176,90 @@ Destructor called
 
 [![member_function](https://github.com/qingqingqingli/CPP/blob/main/images/member_function.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
-### this pointer
+### this pointer (the self keyword)
 
 * In C++, each object gets its own copy of data members and all objects share a single copy of member functions
 
 * One member function only has one copy and is used by multiple objects, how are the proper data members accessed and updated? The compiler supplies an implicit pointer along with the names of the functions as 'this'
 
-* Constructor will be executed when the instance of the class is instantiated
+* Constructor will be executed when the instance of the class is instantiated. It is an opportunity to initialise the data inside of a class during construction
+
+* To refer to your current instance, use the special instance pointer ```this```
+
+> Example of member attributes, functions & this pointer
+
+* *Sample.class.hpp*
+
+```C++
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class Sample {
+
+	public:
+
+	int		foo;
+
+	Sample(void);
+	~Sample(void);
+
+	void	bar(void);
+};
+
+#endif
+```
+
+* *Sample.class.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+Sample::Sample(void) {
+	std::cout << "Constructor called" << std::endl;
+
+	this->foo = 42;
+	std::cout << "this->foo: " << this->foo << std::endl;
+
+	// it is possible to call a function from an instance pointer
+	this->bar();
+	return;
+}
+
+Sample::~Sample(void) {
+	std::cout << "Destructor called" << std::endl;
+	return;
+}
+
+void	Sample::bar(void) {
+	std::cout << "Member function bar called" << std::endl;
+	return;
+}
+```
+
+* *main.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+int		main(void)
+{
+	Sample	instance;
+
+	return (0);
+}
+```
+
+* *result*
+
+```Shell
+Constructor called
+this->foo: 42
+Member function bar called
+Destructor called
+```
+
 
 ### initializer list
 
