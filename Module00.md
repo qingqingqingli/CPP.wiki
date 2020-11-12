@@ -743,12 +743,12 @@ Sample::~Sample(void)
 	return;
 }
 
-int		Sample::getFoo(void) const
+int	Sample::getFoo(void) const
 {
 	return this->_foo;
 }
 
-int		Sample::compare(Sample *other) const
+int	Sample::compare(Sample *other) const
 {
 	if (this->_foo < other->getFoo())
 		return (-1);
