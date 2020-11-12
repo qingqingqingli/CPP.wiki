@@ -592,7 +592,7 @@ Destructor called
 
 * In practice, all attributes of a class are private. Getters are the interface between the user and private attributes, to be sure that the values are always correct.
 
-* They usually have the prefix of ```get``` and ```set```. Getter can only access in the read-only mode and won't alter the content of the class.
+* They usually have the prefix of ```get``` and ```set```. Getter can only access in the read-only mode and won't alter the content of the class. It allows you to have some control over what to give to the user. It also sets control to the user's input and make sure that they make sense
 
 > Example of getter
 
@@ -689,13 +689,121 @@ instance.getFoo() = 42
 Destructor called
 ```
 
-### comparison operators
+### comparison
 
-* Comparison operators are used to compare two values
+* There are physical equality and structural equality
 
-> A list of comparison operators ([source link](https://www.w3schools.com/cpp/cpp_operators_comparison.asp))
+* ACTION: Need to understand more about physical and structural equality
 
-[![comparisons](https://github.com/qingqingqingli/CPP/blob/main/images/comparisons.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+> Example of comparison
+
+* *Sample.class.hpp*
+
+```C++
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class Sample {
+
+public:
+
+	Sample(int v);
+	~Sample(void);
+
+	int	getFoo(void) const;
+	// taking as a parameter (the address of a sample instance). Making a
+	// comparison between the current instance and the passed parameter instance
+	int	compare(Sample *other) const ;
+
+private:
+
+	int	_foo;
+
+};
+
+#endif
+```
+
+* *Sample.class.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+Sample::Sample(int v) : _foo(v)
+{
+	std::cout << "Constructor called" << std::endl;
+	return;
+}
+
+Sample::~Sample(void)
+{
+	std::cout << "Destructor called" << std::endl;
+	return;
+}
+
+int		Sample::getFoo(void) const
+{
+	return this->_foo;
+}
+
+int		Sample::compare(Sample *other) const
+{
+	if (this->_foo < other->getFoo())
+		return (-1);
+	else if (this->_foo > other->getFoo())
+		return (1);
+	return (0);
+}
+```
+
+* *main.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+int	main(void)
+{
+	Sample instance1(42);
+	Sample instance2(42);
+
+	if (&instance1 == &instance1)
+		std::cout << "instance 1 and instance 1 are physically equal" << std::endl;
+	else
+		std::cout << "instance 1 and instance 1 are not physically equal" << std::endl;
+
+	if (&instance1 == &instance2)
+		std::cout << "instance 1 and instance 2 are physically equal" << std::endl;
+	else
+		std::cout << "instance 1 and instance 2 are not physically equal" << std::endl;
+
+	if (instance1.compare(&instance1) == 0)
+		std::cout << "instance 1 and instance 1 are structurally equal" << std::endl;
+	else
+		std::cout << "instance 1 and instance 1 are not structurally equal" << std::endl;
+
+	if (instance1.compare(&instance2) == 0)
+		std::cout << "instance 1 and instance 2 are structurally equal" << std::endl;
+	else
+		std::cout << "instance 1 and instance 2 are not structurally equal" << std::endl;
+
+	return (0);
+}
+```
+
+* *result*
+
+```Shell
+Constructor called
+Constructor called
+instance 1 and instance 1 are physically equal
+instance 1 and instance 2 are not physically equal
+instance 1 and instance 1 are structurally equal
+instance 1 and instance 2 are structurally equal
+Destructor called
+Destructor called
+```
 
 
 ### non member attributes & functions
