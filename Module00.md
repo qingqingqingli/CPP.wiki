@@ -15,7 +15,7 @@ namespace	Bar {
 	int	f(void) {return 6;}
 }
 
-//namespace aliasing
+//namespace aliasing to keep a shorter and more expressive syntax
 namespace 	Muf = Bar;
 
 ```
