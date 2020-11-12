@@ -72,6 +72,9 @@ the data and the functions that manipulates them
 yields other things in our software that we care about. In particular, it yields
 flexibility and robustness
 
+* Unencapsulated software is flexible, and as a result, it's not very robust.
+When the world changes, the software is unable to gracefully change with it
+
 > An illustration of encapsulation ([source link](https://www.geeksforgeeks.org/encapsulation-in-c/))
 
 [![encapsulation](https://github.com/qingqingqingli/CPP/blob/main/images/encapsulation.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
