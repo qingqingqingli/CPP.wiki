@@ -1,3 +1,9 @@
+## Content table
+
+* [namespaces](### namespaces)
+* [stdio streams](### stdio streams)
+* [class & instance](### class & instance)
+
 ### namespaces
 
 * namespaces provides a method for preventing name conflicts in large projects. It allows you to group symbols that are related together
