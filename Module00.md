@@ -614,7 +614,7 @@ public:
 
 private:
 
-	int		_foo;
+	int	_foo;
 
 };
 
