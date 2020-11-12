@@ -121,7 +121,7 @@ a return type
 
 > An example of Class
 
-* Sample.class.hpp
+* *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -138,7 +138,7 @@ public:
 #endif
 ```
 
-* Sample.class.cpp
+* *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -155,7 +155,7 @@ Sample::~Sample(void) {
 }
 ```
 
-* main.cpp
+* *main.cpp*
 
 ```C++
 #include "Sample.class.hpp"
@@ -168,7 +168,7 @@ int	main(void) {
 }
 ```
 
-* result
+* *result*
 ```shell
 Constructor called
 Destructor called
