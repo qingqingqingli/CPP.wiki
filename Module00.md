@@ -1,14 +1,13 @@
 ### namespaces
 
-namespaces provides a method for preventing name conflicts in large projects.
+* namespaces provides a method for preventing name conflicts in large projects.
 It allows you to group symbols that are related together
 
-All the entities included in the ```C++ standard library``` are included in the
-```std``` namespace
+* All the entities included in the ```C++ standard library``` are
+included in the ```std``` namespace
 
-However, ```using namespace std``` is considered bad practice, as it imports
-the entirety of the ```std``` namespace into the current namespace of the program.
-It's better to use scope resolution operator access the specific entity (like
+* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's
+better to use scope resolution operator access the specific entity (like
 ```std::cout```)
 
 ``` C++
@@ -72,13 +71,13 @@ Muf::f():		[6]
 
 ### stdio streams
 
-Streams acts as an intermediaries between the programs and the actual IO
+* Streams acts as an intermediaries between the programs and the actual IO
 devices, in such the way that frees the programmers from handling the actual
 devices
 
-```<<``` ```>>``` redirects the flow to a stream (like ```std::cout```)
+* ```<<``` ```>>``` redirects the flow to a stream (like ```std::cout```)
 
-Object ```std::endl``` handles newline character on different OS
+* Object ```std::endl``` handles newline character on different OS
 
 ```C++
 
