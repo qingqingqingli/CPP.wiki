@@ -63,6 +63,15 @@ by the program
 
 ### encapsulation
 
+* In Object Oriented Programming, encapsulation is defined as binding together
+the data and the functions that manipulates them.
+
+* Encapsulation also leads to data abstration or hiding.
+
+> An illustration of encapsulation ([source link](https://www.geeksforgeeks.org/encapsulation-in-c/))
+
+[![encapsulation](https://github.com/qingqingqingli/CPP/blob/main/images/encapsulation.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+
 ### class vs struct
 
 ### accessors
