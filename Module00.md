@@ -1,9 +1,17 @@
-### Content table
+## Content table
 
 - [namespaces](https://github.com/qingqingqingli/CPP/wiki/Module00#namespaces)
 - [stdio streams](https://github.com/qingqingqingli/CPP/wiki/Module00#stdio-streams)
-
----
+- [class & instance](https://github.com/qingqingqingli/CPP/wiki/Module00#class--instance)
+- [member attributes & member functions](https://github.com/qingqingqingli/CPP/wiki/Module00#member-attributes--member-functions)
+- [this pointer (the self keyword)](https://github.com/qingqingqingli/CPP/wiki/Module00#this-pointer-the-self-keyword)
+- [const](https://github.com/qingqingqingli/CPP/wiki/Module00#const)
+- [visibility](https://github.com/qingqingqingli/CPP/wiki/Module00#visibility)
+- [encapsulation](https://github.com/qingqingqingli/CPP/wiki/Module00#encapsulation)
+- [class vs struct](https://github.com/qingqingqingli/CPP/wiki/Module00#class-vs-struct)
+- [accessors](https://github.com/qingqingqingli/CPP/wiki/Module00#accessors)
+- [non member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#non-member-attributes--functions)
+- [pointers to members](https://github.com/qingqingqingli/CPP/wiki/Module00#pointers-to-members)
 
 ### namespaces
 
@@ -593,7 +601,7 @@ Destructor called
 [![comparisons](https://github.com/qingqingqingli/CPP/blob/main/images/comparisons.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 
-### non member attributes & non member functions
+### non member attributes & functions
 
 * Non member functions always appears outside of a class
 
