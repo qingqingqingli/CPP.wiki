@@ -1,14 +1,10 @@
 ### namespaces
 
-* namespaces provides a method for preventing name conflicts in large projects.
-It allows you to group symbols that are related together
+* namespaces provides a method for preventing name conflicts in large projects. It allows you to group symbols that are related together
 
-* All the entities included in the ```C++ standard library``` are
-included in the ```std``` namespace
+* All the entities included in the ```C++ standard library``` are included in the ```std``` namespace
 
-* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's
-better to use scope resolution operator access the specific entity (like
-```std::cout```)
+* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator access the specific entity (like ```std::cout```)
 
 ``` C++
 
@@ -71,9 +67,7 @@ Muf::f():		[6]
 
 ### stdio streams
 
-* Streams acts as an intermediaries between the programs and the actual IO
-devices, in such the way that frees the programmers from handling the actual
-devices
+* Streams acts as an intermediaries between the programs and the actual IO devices, in such the way that frees the programmers from handling the actual devices
 
 * ```<<``` ```>>``` redirects the flow to a stream (like ```std::cout```)
 
@@ -105,24 +99,16 @@ You entered: [xx]
 
 ### class & instance
 
-C++ is an object-oriented programming language. An object is created from a
-class. Everything in C++ is associated with classes and objects, along with its
-attributes(variables) and methods(functions)
+C++ is an object-oriented programming language. An object is created from a class. Everything in C++ is associated with classes and objects, along with its attributes(variables) and methods(functions)
 
-A class is a user-defined data type. It works as an object constructor, or a
-blueprint for creating objects. A class is static and it's a model which objects
-are built on. Instance is the dynamic part and it's an instantiation of a class
+A class is a user-defined data type. It works as an object constructor, or a blueprint for creating objects. A class is static and it's a model which objects are built on. Instance is the dynamic part and it's an instantiation of a class
 
-```Constructors``` and ```destructors``` are special member functions of classes
-that are used to construct and destroy class objects.
+```Constructors``` and ```destructors``` are special member functions of classes that are used to construct and destroy class objects.
 
-* Constructor may involve memory allocation and initialization for objects.
-Destructor may involve cleanup and deallocation of memory for objects
-* Like other member functions, constructors and destructors are declared within
-a class declaration. They can be defined inline or external to the class declaration
+* Constructor may involve memory allocation and initialization for objects. Destructor may involve cleanup and deallocation of memory for objects
+* Like other member functions, constructors and destructors are declared within a class declaration. They can be defined inline or external to the class declaration
 * Constructor and destructor don't have a return type
-* The compiler ```automatically``` calls constructors when defining class objects and
-calls destructors when class objects go out of scope.
+* The compiler ```automatically``` calls constructors when defining class objects and calls destructors when class objects go out of scope.
 
 > An example of Class
 
@@ -182,10 +168,9 @@ Destructor called
 
 ### member attributes & member functions
 
-* A member function of a class is a function that has its definition or its
-prototype within the class definition like any other variable. It operates on
-any object of the class of which it is a member, and has access to all the
-members of a class for that object.
+* A member function of a class is a function that has its definition or its prototype within the class definition like any other variable. t operates on any object of the class of which it is a member, and has access to all the members of a class for that object.
+
+* Member attribute is a variable you have in your class, and you may use from an instance.
 
 > An example of class and member functions ([source link](https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
 
@@ -193,23 +178,17 @@ members of a class for that object.
 
 ### this pointer
 
-* In C++, each object gets its own copy of data members and all objects share a
-single copy of member functions
+* In C++, each object gets its own copy of data members and all objects share a single copy of member functions
 
-* One member function only has one copy and is used by multiple objects, how are
-the proper data members accessed and updated? The compiler supplies an implicit
-pointer along with the names of the functions as 'this'
+* One member function only has one copy and is used by multiple objects, how are the proper data members accessed and updated? The compiler supplies an implicit pointer along with the names of the functions as 'this'
+
+* Constructor will be executed when the instance of the class is instantiated
 
 ### initializer list
 
-* Initializer List is used in initializing the data members of a class. The list
-of members to be initialized is indicated with constructor as a comma-separated
-list followed by a colon
+* Initializer List is used in initializing the data members of a class. The list of members to be initialized is indicated with constructor as a comma-separated list followed by a colon
 
-* const data members must be initialized using Initializer List. No memory is
-allocated separately for const data member. It is folded in the symbol table due
-to which we need to initialize it. it is also a copy constructor. We don't need
-to call the assignment operator which means we are avoiding one extra operation
+* const data members must be initialized using Initializer List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
 
 > An example of initialization of non-static const data member ([source link](https://www.geeksforgeeks.org/when-do-we-use-initializer-list-in-c/))
 
@@ -217,22 +196,17 @@ to call the assignment operator which means we are avoiding one extra operation
 
 ### const
 
-* Variables declared with 'const' added become constants and cannot be altered
-by the program
+* Variables declared with 'const' added become constants and cannot be altered by the program
 
 ### encapsulation
 
-* In Object Oriented Programming, encapsulation is defined as binding together
-the data and the functions that manipulates them
+* In Object Oriented Programming, encapsulation is defined as binding together the data and the functions that manipulates them
 
 * Encapsulation also leads to data abstration or hiding
 
-* Encapsulation is a means, not an end. Encapsulation is useful only because it
-yields other things in our software that we care about. In particular, it yields
-flexibility and robustness
+* Encapsulation is a means, not an end. Encapsulation is useful only because it yields other things in our software that we care about. In particular, it yields flexibility and robustness
 
-* Unencapsulated software is flexible, and as a result, it's not very robust.
-When the world changes, the software is unable to gracefully change with it
+* Unencapsulated software is flexible, and as a result, it's not very robust. When the world changes, the software is unable to gracefully change with it
 
 > An illustration of encapsulation ([source link](https://www.geeksforgeeks.org/encapsulation-in-c/))
 
@@ -242,32 +216,25 @@ When the world changes, the software is unable to gracefully change with it
 
 * A class can also contain functions (called ```methods``` in C++)
 
-* The member variables and methods are hidden from the outside world, unless
-their declaration follows a public label
+* The member variables and methods are hidden from the outside world, unless their declaration follows a public label
 
 * Special methods (```constructor``` and ```destructor```) in C++. They run automatically when an object (an instance of the class) is created and destroyed
 
-* Operators to work on the new data type can be defined using special methods
-(```member functions```)
+* Operators to work on the new data type can be defined using special methods (```member functions```)
 
-* One class can be used as the basis for the definition of another
-(```inheritance```)
+* One class can be used as the basis for the definition of another (```inheritance```)
 
-* Declaring a variable of the new type (an object) requires just the name of
-the class. The keyword ```class``` is not required
+* Declaring a variable of the new type (an object) requires just the name of the class. The keyword ```class``` is not required
 
-* The default accessibility of member variables and methods is ```private```
-in a class in C++, while it's ```public``` in a struct in C
+* The default accessibility of member variables and methods is ```private``` in a class in C++, while it's ```public``` in a struct in C
 
 ### accessors
 
-* An accessor is a member function that allows someone to retrieve the contents
-of a protected data member
+* An accessor is a member function that allows someone to retrieve the contents of a protected data member
 
 1. The accessor must have the same type as the returned variable
 2. The accessor does not need to have arguments
-3. A naming convention must exist, and the name of the accessor must begin with
-the ```get``` prefix
+3. A naming convention must exist, and the name of the accessor must begin with the ```get``` prefix
 
 ### comparison operators
 
@@ -282,8 +249,7 @@ the ```get``` prefix
 
 * Non member functions always appears outside of a class
 
-> An algorithm on whether to choose member function or non member function, created
-by Scott Meyers ([source link](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197))
+> An algorithm on whether to choose member function or non member function, created by Scott Meyers ([source link](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197))
 
 ``` C
 if (f needs to be virtual)
