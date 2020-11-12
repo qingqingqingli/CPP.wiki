@@ -96,6 +96,7 @@ int main(void)
 
 ```
 
+> result
 ```shell
 Hello World!
 Input a word: xx
