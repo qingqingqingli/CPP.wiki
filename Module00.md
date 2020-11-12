@@ -15,6 +15,9 @@ namespace	Bar {
 	int	f(void) {return 6;}
 }
 
+//namespace aliasing
+namespace Muf = Bar;
+
 ```
 
 ### stdio streams
