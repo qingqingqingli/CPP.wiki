@@ -149,6 +149,10 @@ else
 
 ### pointers to members
 
+* Pointers to class member functions and variables
+
+* To have pointer to data member and member functions, you need to make them public
+
 ---
 ### Resources
 
