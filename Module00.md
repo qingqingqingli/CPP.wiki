@@ -105,19 +105,20 @@ You entered: [xx]
 
 ### class & instance
 
-* C++ is an object-oriented programming language. An object is created from a
+C++ is an object-oriented programming language. An object is created from a
 class. Everything in C++ is associated with classes and objects, along with its
 attributes(variables) and methods(functions)
 
-* A class is a user-defined data type. It works as an object constructor, or a
+A class is a user-defined data type. It works as an object constructor, or a
 blueprint for creating objects. A class is static and it's a model which objects
 are built on. Instance is the dynamic part and it's an instantiation of a class
 
-* Constructors and destructors are special member functions of classes that are
-used to construct and destroy class objects. Construction may involve memory
-allocation and initialization for objects. Destruction may involve cleanup and
-deallocation of memory for objects. A constructor and destructor does not have
-a return type
+```Constructors``` and ```destructors``` are special member functions of classes
+that are used to construct and destroy class objects.
+
+* Constructor may involve memory allocation and initialization for objects
+* Destructor may involve cleanup and deallocation of memory for objects.
+* Constructor and destructor don't have a return type
 
 > An example of Class
 
