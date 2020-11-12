@@ -1,8 +1,7 @@
 ### namespaces
 
-* namespaces provides a method for preventing name conflicts in large projects
-
-* It allows you to group symbols that are related together
+* namespaces provides a method for preventing name conflicts in large projects.
+It allows you to group symbols that are related together
 
 * All the entities included in the C++ standard library are
 included in the ```std``` namespace
