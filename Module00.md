@@ -16,7 +16,7 @@ namespace	Bar {
 }
 
 //namespace aliasing
-namespace Muf = Bar;
+namespace 	Muf = Bar;
 
 ```
 
