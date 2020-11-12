@@ -609,7 +609,7 @@ public:
 	Sample(void);
 	~Sample(void);
 
-	int		getFoo(void) const;
+	int	getFoo(void) const;
 	void	setFoo(int v);
 
 private:
@@ -642,7 +642,7 @@ Sample::~Sample(void) {
 }
 
 // grant only read-only access to the attribute
-int		Sample::getFoo(void) const {
+int	Sample::getFoo(void) const {
 	// return a copy of the _foo attribute
 	return this->_foo;
 }
