@@ -3,6 +3,8 @@
 - [namespaces](https://github.com/qingqingqingli/CPP/wiki/Module00#namespaces)
 - [stdio streams](https://github.com/qingqingqingli/CPP/wiki/Module00#stdio-streams)
 
+---
+
 ### namespaces
 
 * namespaces provides a method for preventing name conflicts in large projects. It allows you to group symbols that are related together
