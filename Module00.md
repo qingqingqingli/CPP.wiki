@@ -125,9 +125,9 @@ a return type
 
 > Another example of Class
 
-```C++
-> Sample.class.hpp
+* Sample.class.hpp
 
+```C++
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
@@ -140,9 +140,11 @@ public:
 }; // don't forget to end with semicolon
 
 #endif
+```
 
-> Sample.class.cpp
+* Sample.class.cpp
 
+```C++
 #include <iostream>
 #include "Sample.class.hpp"
 
@@ -155,9 +157,11 @@ Sample::~Sample(void) {
 	std::cout << "Deconstructor called" << std::endl;
 	return ;
 }
+```
 
-> main.cpp
+* main.cpp
 
+```C++
 #include "Sample.class.hpp"
 
 int	main(void) {
