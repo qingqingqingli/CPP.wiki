@@ -31,13 +31,13 @@ int		main(void){
 	printf("::gl_var:		[%d]\n", ::gl_var);
 	printf("::f():			[%d]\n\n", ::f());
 
-	printf("Foo::gl_var:	[%d]\n", Foo::gl_var);
+	printf("Foo::gl_var:		[%d]\n", Foo::gl_var);
 	printf("Foo::f():		[%d]\n\n", Foo::f());
 
-	printf("Bar::gl_var:	[%d]\n", Bar::gl_var);
+	printf("Bar::gl_var:		[%d]\n", Bar::gl_var);
 	printf("Bar::f():		[%d]\n\n", Bar::f());
 
-	printf("Muf::gl_var:	[%d]\n", Muf::gl_var);
+	printf("Muf::gl_var:		[%d]\n", Muf::gl_var);
 	printf("Muf::f():		[%d]\n\n", Muf::f());
 
 	return (0);
@@ -53,13 +53,13 @@ f():			[2]
 ::gl_var:		[1]
 ::f():			[2]
 
-Foo::gl_var:	[3]
+Foo::gl_var:		[3]
 Foo::f():		[4]
 
-Bar::gl_var:	[5]
+Bar::gl_var:		[5]
 Bar::f():		[6]
 
-Muf::gl_var:	[5]
+Muf::gl_var:		[5]
 Muf::f():		[6]
 ```
 
