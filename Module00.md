@@ -3,7 +3,7 @@
 - [namespaces](https://github.com/qingqingqingli/CPP/wiki/Module00#namespaces)
 - [stdio streams](https://github.com/qingqingqingli/CPP/wiki/Module00#stdio-streams)
 - [class & instance](https://github.com/qingqingqingli/CPP/wiki/Module00#class--instance)
-- [member attributes & member functions](https://github.com/qingqingqingli/CPP/wiki/Module00#member-attributes--member-functions)
+- [member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#member-attributes--functions)
 - [this pointer (the self keyword)](https://github.com/qingqingqingli/CPP/wiki/Module00#this-pointer-the-self-keyword)
 - [const](https://github.com/qingqingqingli/CPP/wiki/Module00#const)
 - [visibility](https://github.com/qingqingqingli/CPP/wiki/Module00#visibility)
@@ -181,7 +181,7 @@ Destructor called
 
 ```
 
-### member attributes & member functions
+### member attributes & functions
 
 * A member function of a class is a function that has its definition or its prototype within the class definition like any other variable. t operates on any object of the class of which it is a member, and has access to all the members of a class for that object.
 
