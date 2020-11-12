@@ -11,7 +11,7 @@ namespace	Foo {
 }
 
 namespace	Bar {
-	int gl_var = 5;
+	int 	gl_var = 5;
 	int	f(void) {return 6;}
 }
 
