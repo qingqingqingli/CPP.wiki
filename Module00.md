@@ -423,6 +423,121 @@ this->qd = 42
 Destructor called
 ```
 
+### visibility
+
+* ```Public``` and ```private``` will allow you to control the encapsulation of the members of the class. It means that the attributes and member functions will only be visible from inside the class or from the outside
+
+* ```Public``` attributes and functions can be accessed both inside and outside of the class
+
+* In comparison, ```private``` attributes and functions are only accessible from inside of the class. These attributes and functions are perfectly invisible and inaccessible from the outside of the class, otherwise, the code will not compile
+
+* For attributes or functions that have nothing to do with the user, keep them private in the class. When designing the class, always think about what to keep internal oe expose outside
+
+> Example of const
+
+* *Sample.class.hpp*
+
+```C++
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class Sample {
+
+public:
+
+	int publicFoo;
+
+	// need to consider what makes more sense to place the constructor
+	// and destructor in private or public
+	Sample(void);
+	~Sample(void);
+
+	void publicBar(void) const;
+
+private:
+
+	// use _ prefix for all private identifier
+	// it gives reader a quick idea of which is public or private
+	int _privateFoo;
+
+	void _privateBar(void) const;
+};
+
+#endif
+```
+
+* *Sample.class.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+Sample::Sample(void) {
+	std::cout << "Constructor called" << std::endl;
+
+	this->publicFoo = 0;
+	std::cout << "this->publicFoo = " << this->publicFoo <<std::endl;
+	this->_privateFoo = 0;
+	std::cout << "this->_privateFoo = " << this->_privateFoo <<std::endl;
+
+	this->publicBar();
+	this->_privateBar();
+
+	return;
+}
+
+Sample::~Sample(void) {
+	std::cout << "Destructor called" << std::endl;
+	return;
+}
+
+void	Sample::publicBar(void) const {
+	std::cout << "Member function publicBar called" << std::endl;
+	return;
+}
+
+void	Sample::_privateBar(void) const {
+	std::cout << "Member function _privateBar called" << std::endl;
+	return;
+}
+```
+
+* *main.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+int	main(void)
+{
+	Sample	instance;
+
+	instance.publicFoo = 42;
+	std::cout << "instance.publicFoo = " << instance.publicFoo << std::endl;
+	// it will give compilation error when you want to access private attributes
+	// instance._privateFoo = 42;
+	// std::cout << "instance._privateFoo = " << instance._privateFoo << std::endl;
+
+	instance.publicBar();
+	// it will give compilation error when you want to access private function
+	// instance._privateBar();
+
+	return (0);
+}
+```
+
+* *result*
+
+```Shell
+Constructor called
+this->publicFoo = 0
+this->_privateFoo = 0
+Member function publicBar called
+Member function _privateBar called
+instance.publicFoo = 42
+Member function publicBar called
+Destructor called
+```
 
 ### encapsulation
 
