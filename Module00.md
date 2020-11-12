@@ -262,9 +262,9 @@ Destructor called
 
 ### initialization list
 
-* Initializer List is used in initializing the data members of a class. The list of members to be initialized is indicated with constructor as a comma-separated list followed by a colon
+* Initialization List is used in initializing the data members of a class. The list of members to be initialized is ```indicated with constructor``` as a comma-separated list followed by a colon
 
-* const data members must be initialized using Initializer List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
+* ```const data members``` must be initialized using Initialization List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
 
 > Example of initialization list
 
