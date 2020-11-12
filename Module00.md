@@ -98,9 +98,9 @@ in a class in C++, while it's ```public``` in a struct in C
 * An accessor is a member function that allows someone to retrieve the contents
 of a protected data member
 
-1. The accessor must have the same type as the returned variable
-2. The accessor does not need to have arguments
-3. A naming convention must exist, and the name of the accessor must begin with
+1) The accessor must have the same type as the returned variable
+2) The accessor does not need to have arguments
+3) A naming convention must exist, and the name of the accessor must begin with
 the ```get``` prefix
 
 ### comparisons
