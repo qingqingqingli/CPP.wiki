@@ -110,11 +110,64 @@ class. Everything in C++ is associated with classes and objects, along with its
 attributes(variables) and methods(functions)
 
 * A class is a user-defined data type. It works as an object constructor, or a
-blueprint for creating objects
+blueprint for creating objects. A class is static and it's a model which objects
+are built on. Instance is the dynamic part and it's an instantiation of a class
+
+* Constructors and destructors are special member functions of classes that are
+used to construct and destroy class objects. Construction may involve memory
+allocation and initialization for objects. Destruction may involve cleanup and
+deallocation of memory for objects. A constructor and destructor does not have
+a return type
 
 > An example of class ([source link](https://www.w3schools.com/cpp/cpp_classes.asp))
 
 [![class](https://github.com/qingqingqingli/CPP/blob/main/images/class.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
+
+> Another example of Class
+
+```C++
+> Sample.class.hpp
+
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class	Sample {
+
+public:
+
+	Sample(void); // CPP use the name of the class for constructor
+	~Sample(void); // and the name of the class for destructor
+}; // don't forget to end with semicolon
+
+#endif
+
+> Sample.class.cpp
+
+#include <iostream>
+#include "Sample.class.hpp"
+
+Sample::Sample(void) {
+	std::cout << "Constructor called" << std::endl;
+	return ;
+}
+
+Sample::~Sample(void) {
+	std::cout << "Deconstructor called" << std::endl;
+	return ;
+}
+
+> main.cpp
+
+#include "Sample.class.hpp"
+
+int	main(void) {
+
+	Sample	instance;
+
+	return (0);
+}
+
+```
 
 ### member attributes & member functions
 
