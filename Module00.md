@@ -2,12 +2,18 @@
 
 * namespaces provides a method for preventing name conflicts in large projects
 
+* It allows you to group symbols that are related together
+
 ``` C++
-namespace	Foo{
+namespace	Foo {
 	int 	gl_var = 3;
 	int		f(void) {return 4;}
 }
 
+namespace	Bar {
+	int 	gl_var = 5;
+	int		f(void) {return 6;}
+}
 
 ```
 
