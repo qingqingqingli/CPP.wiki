@@ -725,7 +725,6 @@ Destructor called
 class Sample
 {
 public:
-
 	Sample(int v);
 	~Sample(void);
 
@@ -735,9 +734,7 @@ public:
 	int	compare(Sample *other) const ;
 
 private:
-
 	int	_foo;
-
 };
 
 #endif
