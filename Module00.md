@@ -707,8 +707,8 @@ Destructor called
 ### comparison
 
 - There are ```structural``` equality and ```physical``` equality
-	- ```Structural``` equality means that two objects have equivalent content
-	- ```Physical``` / ```referential``` equality means that the pointers for two objects are the same
+	- ```Structural``` equality means that two objects have equivalent content (Use ```compare()``` function to check in C++)
+	- ```Physical``` / ```referential``` equality means that the pointers for two objects are the same (Use ```==``` to check in C++)
 
 > Below is an illustration ([source link](https://www.cs.umd.edu/class/fall2015/cmsc330/lectures/Ruby1.pdf)):
 
