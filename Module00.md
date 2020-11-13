@@ -868,8 +868,8 @@ public:
 	~Sample(void);
 
 	// non member function
-	// when the function does not have anything to do with the other class functions
-	// but you want it to be part of the class
+	// when the function does not have anything to do with the other class
+	// functions, but you want it to be part of the class
 	static int getNbInst(void);
 
 private:
