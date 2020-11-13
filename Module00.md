@@ -170,7 +170,7 @@ Sample::~Sample(void)
 
 int	main(void)
 {
-	// this line creates an instance & code in constructor will run
+	// the line below instantiate an instance. At the same time, code in constructor will run (to initialise data for instance)
 	Sample	instance;
 	return (0);
 	// destructor is called when the instance goes out of scope
