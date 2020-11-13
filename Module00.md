@@ -22,7 +22,6 @@
 
 - However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator to access the specific entity (like ```std::cout```)
 
-> testfile
 ``` C++
 int	gl_var = 1;
 int	f(void) {return 2;}
@@ -499,7 +498,6 @@ Sample::Sample(void)
 {
 	std::cout << "Constructor called" << std::endl;
 
-	// [Question ❓: can we also use initialisation list here?]
 	this->publicFoo = 0;
 	std::cout << "this->publicFoo = " << this->publicFoo <<std::endl;
 	this->_privateFoo = 0;
