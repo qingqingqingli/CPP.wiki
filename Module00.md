@@ -707,7 +707,7 @@ Destructor called
 ### comparison
 
 - There are ```structural``` equality and ```physical``` equality
-	- ```Structural``` equality means that two objects have equivalent content (Use ```compare()``` function to check in C++)
+	- ```Structural``` equality means that two objects have equivalent content
 	- ```Physical``` / ```referential``` equality means that the pointers for two objects are the same (Use ```==``` to check in C++)
 
 > Below is an illustration ([source link](https://www.cs.umd.edu/class/fall2015/cmsc330/lectures/Ruby1.pdf)):
@@ -781,6 +781,7 @@ int	Sample::compare(Sample *other) const
 
 int	main(void)
 {
+	// physically different but structurally identical instances
 	Sample instance1(42);
 	Sample instance2(42);
 
@@ -823,7 +824,13 @@ Destructor called
 
 ### non member attributes & functions
 
-- Non member functions always appears outside of a class
+- ```Member``` attributes / functions are present inside of a class. It means that the class needs to be instantiated, in order to use this attribute / function. Each attribute will be different in each instance
+
+- ```Non member``` variables and functions exist at the class level, and not at the instance level
+
+- Another terminology:
+	- ```Instance``` variables / functions refers to ```member``` attributes / functions
+	- ```Class``` variables / functions refers to ```non member``` attributes / functions
 
 > An algorithm on whether to choose member function or non member function, created by Scott Meyers ([source link](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197))
 
@@ -847,6 +854,121 @@ else if (f can be implemented via C public interface)
 else
    make f a member function of C;
 ```
+
+> Example of comparison
+
+- *Sample.class.hpp*
+
+```C++
+#ifndef SAMPLE_CLASS_H
+# define SAMPLE_CLASS_H
+
+class Sample {
+
+public:
+
+	Sample(void);
+	~Sample(void);
+
+	// non member function
+	// Question: Does a non member attribute always need to a non member function?
+	static int getNbInst(void);
+
+private:
+
+	// non member attribute
+	// number of instances: this information only makes sense at the class level
+	static int _nbInst;
+
+};
+
+#endif
+```
+
+- *Sample.class.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+Sample::Sample(void)
+{
+	std::cout << "Constructor called" << std::endl;
+	Sample::_nbInst += 1;
+
+	return;
+}
+
+Sample::~Sample(void)
+{
+	std::cout << "Destructor called" << std::endl;
+	Sample::_nbInst -= 1;
+	return;
+}
+
+// With member function, CPP will pass as a parameter, an instance of your class
+// so this-> can be used
+
+// this pointer is not passed for a non member function, so you can't
+// use this-> here
+int	Sample::getNbInst(void)
+{
+	return Sample::_nbInst;
+}
+
+// this is the only way to initialise a non member attribute (static attribute)
+// this is initialised without an instance being created
+int	Sample::_nbInst = 0;
+```
+
+- *main.cpp*
+
+```C++
+#include <iostream>
+#include "Sample.class.hpp"
+
+void f0(void)
+{
+	Sample instance;
+
+	std::cout << "Number of instances = " << instance.getNbInst() << std::endl;
+
+	return;
+}
+
+void f1(void)
+{
+	Sample instance;
+
+	std::cout << "Number of instances = " << instance.getNbInst() << std::endl;
+	f0();
+
+	return;
+}
+
+int main(void)
+{
+	std::cout << "Number of instances = " << Sample::getNbInst() << std::endl;
+	f1();
+	std::cout << "Number of instances = " << Sample::getNbInst() << std::endl;
+
+	return 0;
+}
+```
+
+- *Result*
+
+```Shell
+Number of instances = 0
+Constructor called
+Number of instances = 1
+Constructor called
+Number of instances = 2
+Destructor called
+Destructor called
+Number of instances = 0
+```
+
 
 ### pointers to members
 
