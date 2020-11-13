@@ -596,7 +596,7 @@ Destructor called
 
 - Declaring a variable of the new type (an object) requires just the name of the class. The keyword ```class``` is not required
 
-- ```struct``` and ```class``` work almost the same way in C++. The difference is that the default accessibility / scope of member variables and methods is ```private``` in a class, while it's ```public``` in a struct. The use of ```class``` in generally preferred
+- ```struct``` and ```class``` work almost the same way in C++. The difference is that the default accessibility / scope of member variables and methods is ```private``` in a class, while it's ```public``` in a struct. The use of ```class``` is generally preferred
 
 ### accessors (getters)
 
