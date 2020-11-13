@@ -133,8 +133,8 @@ You entered: [xx]
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
-class	Sample {
-
+class	Sample
+{
 public:
 
 	Sample(void); // CPP use the name of the class for constructor
@@ -150,12 +150,14 @@ public:
 #include <iostream>
 #include "Sample.class.hpp"
 
-Sample::Sample(void) {
+Sample::Sample(void)
+{
 	std::cout << "Constructor called" << std::endl;
 	return ;
 }
 
-Sample::~Sample(void) {
+Sample::~Sample(void)
+{
 	std::cout << "Destructor called" << std::endl;
 	return ;
 }
@@ -166,7 +168,8 @@ Sample::~Sample(void) {
 ```C++
 #include "Sample.class.hpp"
 
-int	main(void) {
+int	main(void)
+{
 	// this line creates an instance & code in constructor will run
 	Sample	instance;
 	return (0);
