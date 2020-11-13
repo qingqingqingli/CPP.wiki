@@ -543,12 +543,12 @@ int	main(void)
 
 	instance.publicFoo = 42;
 	std::cout << "instance.publicFoo = " << instance.publicFoo << std::endl;
-	// it will give compilation error when you want to access private attributes
+	// compilation error when you want to access private attributes
 	// instance._privateFoo = 42;
 	// std::cout << "instance._privateFoo = " << instance._privateFoo << std::endl;
 
 	instance.publicBar();
-	// it will give compilation error when you want to access private function
+	// compilation error when you want to access private function
 	// instance._privateBar();
 
 	return (0);
@@ -559,10 +559,12 @@ int	main(void)
 
 ```Shell
 Constructor called
+// inside the constructor
 this->publicFoo = 0
 this->_privateFoo = 0
 Member function publicBar called
 Member function _privateBar called
+// outside the constructor: can only access public attributes / functions
 instance.publicFoo = 42
 Member function publicBar called
 Destructor called
