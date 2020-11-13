@@ -981,8 +981,8 @@ Number of instances = 0
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
-class Sample {
-
+class Sample
+{
 public:
 
 	int foo;
