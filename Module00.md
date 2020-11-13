@@ -16,11 +16,11 @@
 
 ### namespaces
 
-* namespaces provides a method for preventing name conflicts in large projects. It allows you to group symbols that are related together
+- namespaces provides a method for preventing name conflicts in large projects. It allows you to group symbols that are related together
 
-* All the entities included in the ```C++ standard library``` are included in the ```std``` namespace
+- All the entities included in the ```C++ standard library``` are included in the ```std``` namespace
 
-* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator to access the specific entity (like ```std::cout```)
+- However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator to access the specific entity (like ```std::cout```)
 
 > testfile
 ``` C++
@@ -83,11 +83,11 @@ Muf::f():		[6]
 
 ### stdio streams
 
-* Streams acts as an intermediaries between the programs and the actual IO devices. It frees the programmers from handling the actual devices
+- Streams acts as an intermediaries between the programs and the actual IO devices. It frees the programmers from handling the actual devices
 
-* ```<<``` ```>>``` redirects the flow to or from  a stream (like ```std::cout``` or ```std::cin```)
+- ```<<``` ```>>``` redirects the flow to or from  a stream (like ```std::cout``` or ```std::cin```)
 
-* Object ```std::endl``` handles newline character on different OS
+- Object ```std::endl``` handles newline character on different OS
 
 ```C++
 #include <iostream>
@@ -127,7 +127,7 @@ You entered: [xx]
 
 > An example of Class
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -144,7 +144,7 @@ public:
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -161,7 +161,7 @@ Sample::~Sample(void) {
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include "Sample.class.hpp"
@@ -174,7 +174,7 @@ int	main(void) {
 }
 ```
 
-* *Result*
+- *Result*
 
 ```shell
 Constructor called
@@ -184,9 +184,9 @@ Destructor called
 
 ### member attributes & functions
 
-* A member function of a class is a function that has its definition or its prototype within the class definition like any other variable. t operates on any object of the class of which it is a member, and has access to all the members of a class for that object.
+- A member function of a class is a function that has its definition or its prototype within the class definition like any other variable. t operates on any object of the class of which it is a member, and has access to all the members of a class for that object.
 
-* Member attribute is a variable you have in your class, and you may use from an instance.
+- Member attribute is a variable you have in your class, and you may use from an instance.
 
 > An example of class and member functions ([source link](https://www.tutorialspoint.com/cplusplus/cpp_class_member_functions.htm))
 
@@ -194,17 +194,17 @@ Destructor called
 
 ### this pointer (the self keyword)
 
-* In C++, each object gets its own copy of data members and all objects share a single copy of member functions
+- In C++, each object gets its own copy of data members and all objects share a single copy of member functions
 
-* One member function only has one copy and is used by multiple objects, how are the proper data members accessed and updated? The compiler supplies an implicit pointer along with the names of the functions as 'this'
+- One member function only has one copy and is used by multiple objects, how are the proper data members accessed and updated? The compiler supplies an implicit pointer along with the names of the functions as 'this'
 
-* Constructor will be executed when the instance of the class is instantiated. It is an opportunity to initialise the data inside of a class during construction
+- Constructor will be executed when the instance of the class is instantiated. It is an opportunity to initialise the data inside of a class during construction
 
-* To refer to your current instance, use the special instance pointer ```this```
+- To refer to your current instance, use the special instance pointer ```this```
 
 > Example of member attributes, functions & this pointer
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -225,7 +225,7 @@ class Sample {
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -253,7 +253,7 @@ void	Sample::bar(void) {
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include <iostream>
@@ -267,7 +267,7 @@ int	main(void)
 }
 ```
 
-* *Result*
+- *Result*
 
 ```Shell
 Constructor called
@@ -278,11 +278,11 @@ Destructor called
 
 ### initialization list
 
-* Initialization List is used in initializing the data members of a class. The list of members to be initialized is ```indicated with constructor``` as a comma-separated list followed by a colon
+- Initialization List is used in initializing the data members of a class. The list of members to be initialized is ```indicated with constructor``` as a comma-separated list followed by a colon
 
 > Example of initialization list
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -303,7 +303,7 @@ public:
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -324,7 +324,7 @@ Sample::~Sample(void) {
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include <iostream>
@@ -338,7 +338,7 @@ int	main(void)
 }
 ```
 
-* *Result*
+- *Result*
 
 ```Shell
 Constructor called
@@ -350,15 +350,15 @@ Destructor called
 
 ### const
 
-* Variables declared with ```const``` added become constants and cannot be altered by the program
+- Variables declared with ```const``` added become constants and cannot be altered by the program
 
-* ```const data members``` must be initialized using Initialization List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
+- ```const data members``` must be initialized using Initialization List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
 
-* The more your code is ```const``` and ```read only```, the more your code will be robust in the long term
+- The more your code is ```const``` and ```read only```, the more your code will be robust in the long term
 
 > Example of const
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -381,7 +381,7 @@ public:
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -415,7 +415,7 @@ void	Sample::bar(void) const {
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include <iostream>
@@ -431,7 +431,7 @@ int main() {
 }
 ```
 
-* *Result*
+- *Result*
 
 ```Shell
 this->pi = 3.14
@@ -441,17 +441,17 @@ Destructor called
 
 ### visibility
 
-* ```Public``` and ```private``` will allow you to control the encapsulation of the members of the class. It means that the attributes and member functions will only be visible from inside the class or from the outside
+- ```Public``` and ```private``` will allow you to control the encapsulation of the members of the class. It means that the attributes and member functions will only be visible from inside the class or from the outside
 
-* ```Public``` attributes and functions can be accessed both inside and outside of the class
+- ```Public``` attributes and functions can be accessed both inside and outside of the class
 
-* In comparison, ```private``` attributes and functions are only accessible from inside of the class. These attributes and functions are perfectly invisible and inaccessible from the outside of the class, otherwise, the code will not compile
+- In comparison, ```private``` attributes and functions are only accessible from inside of the class. These attributes and functions are perfectly invisible and inaccessible from the outside of the class, otherwise, the code will not compile
 
-* For attributes or functions that have nothing to do with the user, keep them private in the class. When designing the class, always think about what to keep internal oe expose outside
+- For attributes or functions that have nothing to do with the user, keep them private in the class. When designing the class, always think about what to keep internal oe expose outside
 
 > Example of const
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -482,7 +482,7 @@ private:
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -518,7 +518,7 @@ void	Sample::_privateBar(void) const {
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include <iostream>
@@ -542,7 +542,7 @@ int	main(void)
 }
 ```
 
-* *Result*
+- *Result*
 
 ```Shell
 Constructor called
@@ -557,13 +557,13 @@ Destructor called
 
 ### encapsulation
 
-* In Object Oriented Programming, encapsulation is defined as binding together the data and the functions that manipulates them
+- In Object Oriented Programming, encapsulation is defined as binding together the data and the functions that manipulates them
 
-* Encapsulation also leads to data abstration or hiding
+- Encapsulation also leads to data abstration or hiding
 
-* Encapsulation is a means, not an end. Encapsulation is useful only because it yields other things in our software that we care about. In particular, it yields flexibility and robustness
+- Encapsulation is a means, not an end. Encapsulation is useful only because it yields other things in our software that we care about. In particular, it yields flexibility and robustness
 
-* Unencapsulated software is flexible, and as a result, it's not very robust. When the world changes, the software is unable to gracefully change with it
+- Unencapsulated software is flexible, and as a result, it's not very robust. When the world changes, the software is unable to gracefully change with it
 
 > An illustration of encapsulation ([source link](https://www.geeksforgeeks.org/encapsulation-in-c/))
 
@@ -571,33 +571,33 @@ Destructor called
 
 ### class vs struct
 
-* A class can also contain functions (called ```methods``` in C++). The member variables and methods are hidden from the outside world, unless their declaration follows a public label
+- A class can also contain functions (called ```methods``` in C++). The member variables and methods are hidden from the outside world, unless their declaration follows a public label
 
-* Special methods (```constructor``` and ```destructor```) in C++. They run automatically when an object (an instance of the class) is created and destroyed
+- Special methods (```constructor``` and ```destructor```) in C++. They run automatically when an object (an instance of the class) is created and destroyed
 
-* Operators to work on the new data type can be defined using special methods (```member functions```)
+- Operators to work on the new data type can be defined using special methods (```member functions```)
 
-* One class can be used as the basis for the definition of another (```inheritance```)
+- One class can be used as the basis for the definition of another (```inheritance```)
 
-* Declaring a variable of the new type (an object) requires just the name of the class. The keyword ```class``` is not required
+- Declaring a variable of the new type (an object) requires just the name of the class. The keyword ```class``` is not required
 
-* ```struct``` and ```class``` work exactly the same way in C++. The difference is that the default accessibility / scope of member variables and methods is ```private``` in a class, while it's ```public``` in a struct
+- ```struct``` and ```class``` work exactly the same way in C++. The difference is that the default accessibility / scope of member variables and methods is ```private``` in a class, while it's ```public``` in a struct
 
 ### accessors (getters)
 
-* An accessor is a member function that allows someone to retrieve the contents of a protected data member
+- An accessor is a member function that allows someone to retrieve the contents of a protected data member
 
 1. The accessor must have the same type as the returned variable
 2. The accessor does not need to have arguments
 3. A naming convention must exist, and the name of the accessor must begin with the ```get``` prefix
 
-* In practice, all attributes of a class are private. Getters are the interface between the user and private attributes, to be sure that the values are always correct.
+- In practice, all attributes of a class are private. Getters are the interface between the user and private attributes, to be sure that the values are always correct.
 
-* They usually have the prefix of ```get``` and ```set```. Getter can only access in the read-only mode and won't alter the content of the class. It allows you to have some control over what to give to the user. It also sets control to the user's input and make sure that they make sense
+- They usually have the prefix of ```get``` and ```set```. Getter can only access in the read-only mode and won't alter the content of the class. It allows you to have some control over what to give to the user. It also sets control to the user's input and make sure that they make sense
 
 > Example of getter
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -622,7 +622,7 @@ private:
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -661,7 +661,7 @@ void	Sample::setFoo(int v) {
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include <iostream>
@@ -680,7 +680,7 @@ int	main(void)
 }
 ```
 
-* *Result*
+- *Result*
 
 ```Shell
 Constructor called
@@ -692,13 +692,13 @@ Destructor called
 
 ### comparison
 
-* There are physical equality and structural equality
+- There are physical equality and structural equality
 
-* ACTION: Need to understand more about physical and structural equality
+- ACTION: Need to understand more about physical and structural equality
 
 > Example of comparison
 
-* *Sample.class.hpp*
+- *Sample.class.hpp*
 
 ```C++
 #ifndef SAMPLE_CLASS_H
@@ -725,7 +725,7 @@ private:
 #endif
 ```
 
-* *Sample.class.cpp*
+- *Sample.class.cpp*
 
 ```C++
 #include <iostream>
@@ -758,7 +758,7 @@ int	Sample::compare(Sample *other) const
 }
 ```
 
-* *main.cpp*
+- *main.cpp*
 
 ```C++
 #include <iostream>
@@ -793,7 +793,7 @@ int	main(void)
 }
 ```
 
-* *Result*
+- *Result*
 
 ```Shell
 Constructor called
@@ -809,7 +809,7 @@ Destructor called
 
 ### non member attributes & functions
 
-* Non member functions always appears outside of a class
+- Non member functions always appears outside of a class
 
 > An algorithm on whether to choose member function or non member function, created by Scott Meyers ([source link](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197))
 
@@ -836,14 +836,14 @@ else
 
 ### pointers to members
 
-* Pointers to class member functions and variables
+- Pointers to class member functions and variables
 
-* To have pointer to data member and member functions, you need to make them public
+- To have pointer to data member and member functions, you need to make them public
 
 ---
 ### Resources
 
-* [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
-* [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
-* [struct vs class in C++](https://blogs.sw.siemens.com/embedded-software/2014/06/02/struct-vs-class-in-c/)
-* [How Non-Member Functions Improve Encapsulation](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197)
+- [Stream IO and File IO](https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html)
+- [The C++ 'const' Declaration: Why & How](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
+- [struct vs class in C++](https://blogs.sw.siemens.com/embedded-software/2014/06/02/struct-vs-class-in-c/)
+- [How Non-Member Functions Improve Encapsulation](https://www.drdobbs.com/cpp/how-non-member-functions-improve-encapsu/184401197)
