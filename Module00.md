@@ -216,15 +216,14 @@ Destructor called
 
 class Sample
 {
-
 	public:
 
-	int	foo;
+		int	foo;
 
-	Sample(void);
-	~Sample(void);
+		Sample(void);
+		~Sample(void);
 
-	void	bar(void);
+		void	bar(void);
 };
 
 #endif
