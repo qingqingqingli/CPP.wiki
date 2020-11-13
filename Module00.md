@@ -214,7 +214,8 @@ Destructor called
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
-class Sample {
+class Sample
+{
 
 	public:
 
@@ -235,7 +236,8 @@ class Sample {
 #include <iostream>
 #include "Sample.class.hpp"
 
-Sample::Sample(void) {
+Sample::Sample(void)
+{
 	std::cout << "Constructor called" << std::endl;
 
 	this->foo = 42;
@@ -246,12 +248,14 @@ Sample::Sample(void) {
 	return;
 }
 
-Sample::~Sample(void) {
+Sample::~Sample(void)
+{
 	std::cout << "Destructor called" << std::endl;
 	return;
 }
 
-void	Sample::bar(void) {
+void	Sample::bar(void)
+{
 	std::cout << "Member function bar called" << std::endl;
 	return;
 }
