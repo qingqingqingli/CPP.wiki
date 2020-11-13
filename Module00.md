@@ -868,8 +868,8 @@ public:
 	~Sample(void);
 
 	// non member function
-	// [Question ❓] Does a non member attribute always need to a non member function?
-	// And does it always need to be a public function?
+	// when the function does not have anything to do with the other class functions
+	// but you want it to be part of the class
 	static int getNbInst(void);
 
 private:
