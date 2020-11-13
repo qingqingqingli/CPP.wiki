@@ -394,6 +394,7 @@ public:
 #include <iostream>
 #include "Sample.class.hpp"
 
+// [Question ❓]
 // it's not assigning f value to pi attribute
 // it's initialising pi attribute to the f value
 Sample::Sample(float const f) : pi(f), qd(42) {
@@ -464,13 +465,13 @@ Destructor called
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
-class Sample {
-
+class Sample
+{
 public:
 
 	int publicFoo;
 
-	// need to consider what makes more sense to place the constructor
+	// need to consider what makes more sense to place the constructor \
 	// and destructor in private or public
 	Sample(void);
 	~Sample(void);
@@ -495,9 +496,11 @@ private:
 #include <iostream>
 #include "Sample.class.hpp"
 
-Sample::Sample(void) {
+Sample::Sample(void)
+{
 	std::cout << "Constructor called" << std::endl;
 
+	// [Question ❓: why not use initialisation list here?]
 	this->publicFoo = 0;
 	std::cout << "this->publicFoo = " << this->publicFoo <<std::endl;
 	this->_privateFoo = 0;
@@ -509,17 +512,20 @@ Sample::Sample(void) {
 	return;
 }
 
-Sample::~Sample(void) {
+Sample::~Sample(void)
+{
 	std::cout << "Destructor called" << std::endl;
 	return;
 }
 
-void	Sample::publicBar(void) const {
+void	Sample::publicBar(void) const
+{
 	std::cout << "Member function publicBar called" << std::endl;
 	return;
 }
 
-void	Sample::_privateBar(void) const {
+void	Sample::_privateBar(void) const
+{
 	std::cout << "Member function _privateBar called" << std::endl;
 	return;
 }
