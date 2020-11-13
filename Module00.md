@@ -500,7 +500,7 @@ Sample::Sample(void)
 {
 	std::cout << "Constructor called" << std::endl;
 
-	// [Question ❓: why not use initialisation list here?]
+	// [Question ❓: can we also use initialisation list here?]
 	this->publicFoo = 0;
 	std::cout << "this->publicFoo = " << this->publicFoo <<std::endl;
 	this->_privateFoo = 0;
