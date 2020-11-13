@@ -20,7 +20,7 @@
 
 * All the entities included in the ```C++ standard library``` are included in the ```std``` namespace
 
-* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator access the specific entity (like ```std::cout```)
+* However, ```using namespace std``` is considered bad practice, as it imports the entirety of the ```std``` namespace into the current namespace of the program. It's better to use scope resolution operator to access the specific entity (like ```std::cout```)
 
 > testfile
 ``` C++
@@ -37,7 +37,7 @@ namespace	Bar {
 	int	f(void) {return 6;}
 }
 
-//namespace aliasing to keep a shorter and more expressive syntax
+// use namespace aliasing to keep a shorter and more expressive syntax
 // :: scope resolution operator
 namespace 	Muf = Bar;
 
@@ -83,7 +83,7 @@ Muf::f():		[6]
 
 ### stdio streams
 
-* Streams acts as an intermediaries between the programs and the actual IO devices, in such the way that frees the programmers from handling the actual devices
+* Streams acts as an intermediaries between the programs and the actual IO devices. It frees the programmers from handling the actual devices
 
 * ```<<``` ```>>``` redirects the flow to a stream (like ```std::cout```)
 
