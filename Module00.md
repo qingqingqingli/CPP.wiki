@@ -559,12 +559,12 @@ int	main(void)
 
 ```Shell
 Constructor called
-// inside the constructor
+# inside the constructor
 this->publicFoo = 0
 this->_privateFoo = 0
 Member function publicBar called
 Member function _privateBar called
-// outside the constructor: can only access public attributes / functions
+# outside the constructor: can only access public attributes / functions
 instance.publicFoo = 42
 Member function publicBar called
 Destructor called
