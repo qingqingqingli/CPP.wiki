@@ -394,7 +394,6 @@ public:
 #include <iostream>
 #include "Sample.class.hpp"
 
-// [Question ❓]
 // it's not assigning f value to pi attribute
 // it's initialising pi attribute to the f value
 Sample::Sample(float const f) : pi(f), qd(42) {
@@ -871,7 +870,7 @@ public:
 	~Sample(void);
 
 	// non member function
-	// Question: Does a non member attribute always need to a non member function?
+	// [Question ❓] Does a non member attribute always need to a non member function? And does it always need to be a public function?
 	static int getNbInst(void);
 
 private:
