@@ -85,7 +85,7 @@ Muf::f():		[6]
 
 * Streams acts as an intermediaries between the programs and the actual IO devices. It frees the programmers from handling the actual devices
 
-* ```<<``` ```>>``` redirects the flow to a stream (like ```std::cout```)
+* ```<<``` ```>>``` redirects the flow to or from  a stream (like ```std::cout``` or ```std::cin```)
 
 * Object ```std::endl``` handles newline character on different OS
 
@@ -114,16 +114,16 @@ You entered: [xx]
 
 ### class & instance
 
-C++ is an object-oriented programming language. An object is created from a class. Everything in C++ is associated with classes and objects, along with its attributes(variables) and methods(functions)
+- C++ is an object-oriented programming language. An object is created from a class. Everything in C++ is associated with classes and objects, along with its attributes(```variables```) and methods(```functions```)
 
-A class is a user-defined data type. It works as an object constructor, or a blueprint for creating objects. A class is static and it's a model which objects are built on. Instance is the dynamic part and it's an instantiation of a class
+- A class is a user-defined data type. It works as an object constructor, or a blueprint for creating objects. A class is static and it's a model which objects are built on. Instance is the dynamic part and it's an ```instantiation``` of a class
 
-```Constructors``` and ```destructors``` are special member functions of classes that are used to construct and destroy class objects.
+- ```Constructors``` and ```destructors``` are special member functions of classes that are used to construct and destroy class objects.
 
-* Constructor may involve memory allocation and initialization for objects. Destructor may involve cleanup and deallocation of memory for objects
-* Like other member functions, constructors and destructors are declared within a class declaration. They can be defined inline or external to the class declaration
-* Constructor and destructor don't have a return type
-* The compiler ```automatically``` calls constructors when defining class objects and calls destructors when class objects go out of scope.
+	- ```Constructor``` may involve memory allocation and initialization for objects. ```Destructor``` may involve cleanup and deallocation of memory for objects
+	- Like other member functions, constructors and destructors are declared within a class declaration. They can be defined inline or external to the class declaration
+	- ```Constructor``` and ```destructor``` don't have a return type
+	- The compiler ```automatically``` calls constructors when defining class objects and calls destructors when class objects go out of scope.
 
 > An example of Class
 
