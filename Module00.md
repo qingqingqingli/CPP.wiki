@@ -706,9 +706,9 @@ Destructor called
 
 ### comparison
 
-- There are physical equality and structural equality
+- There are physical equality and structural equality. Below is an illustration ([source link](https://www.cs.umd.edu/class/fall2015/cmsc330/lectures/Ruby1.pdf)):
 
-- ACTION: Need to understand more about physical and structural equality
+[![equality](https://github.com/qingqingqingli/CPP/blob/main/images/equality.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
 > Example of comparison
 
@@ -718,8 +718,8 @@ Destructor called
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
-class Sample {
-
+class Sample
+{
 public:
 
 	Sample(int v);
