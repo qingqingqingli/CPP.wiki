@@ -285,7 +285,7 @@ Destructor called
 
 ### initialization list
 
-- Initialization List is used in initializing the data members of a class. The list of members to be initialized is ```indicated with constructor``` as a comma-separated list followed by a colon
+- Initialization list is used in initializing the data members of a class. The list of members to be initialized is ```indicated with constructor``` as a comma-separated list followed by a colon
 
 > Example of initialization list
 
