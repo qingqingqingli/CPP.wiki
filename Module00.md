@@ -359,7 +359,7 @@ Destructor called
 
 - Variables declared with ```const``` added become constants and cannot be altered by the program
 
-- ```const data members``` must be initialized using Initialization List. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
+- ```const data members``` must be initialized using ```initialization list```. No memory is allocated separately for const data member. It is folded in the symbol table due to which we need to initialize it. it is also a copy constructor. We don't need to call the assignment operator which means we are avoiding one extra operation
 
 - The more your code is ```const``` and ```read only```, the more your code will be robust in the long term
 
@@ -371,8 +371,8 @@ Destructor called
 #ifndef SAMPLE_CLASS_H
 # define SAMPLE_CLASS_H
 
-class Sample {
-
+class Sample
+{
 public:
 
 	float const pi;
@@ -409,7 +409,7 @@ Sample::~Sample(void) {
 }
 
 // this is central to CPP
-// define the const when your member function should never be changed in the
+// define const when your member function should never be changed in the \
 // current instance of your class
 void	Sample::bar(void) const {
 
@@ -454,7 +454,7 @@ Destructor called
 
 - In comparison, ```private``` attributes and functions are only accessible from inside of the class. These attributes and functions are perfectly invisible and inaccessible from the outside of the class, otherwise, the code will not compile
 
-- For attributes or functions that have nothing to do with the user, keep them private in the class. When designing the class, always think about what to keep internal oe expose outside
+- ```Keep in mind```: for attributes or functions that have nothing to do with the user, keep them private in the class. When designing the class, always think about what to keep internal oe expose outside
 
 > Example of const
 
