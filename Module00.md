@@ -706,7 +706,11 @@ Destructor called
 
 ### comparison
 
-- There are physical equality and structural equality. Below is an illustration ([source link](https://www.cs.umd.edu/class/fall2015/cmsc330/lectures/Ruby1.pdf)):
+- There are ```structural``` equality and ```physical``` equality
+	- ```Structural``` equality means that two objects have equivalent content
+	- ```Physical``` / ```referential``` equality means that the pointers for two objects are the same
+
+> Below is an illustration ([source link](https://www.cs.umd.edu/class/fall2015/cmsc330/lectures/Ruby1.pdf)):
 
 [![equality](https://github.com/qingqingqingli/CPP/blob/main/images/equality.png)](https://github.com/qingqingqingli/CPP/wiki/Module00)
 
@@ -819,7 +823,6 @@ instance 1 and instance 2 are structurally equal
 Destructor called
 Destructor called
 ```
-
 
 ### non member attributes & functions
 
