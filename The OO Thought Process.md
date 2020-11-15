@@ -83,3 +83,9 @@ One of the major design issues in OO programming is to factor out commonality of
 > An example of inheritance
 
 [![inheritance](https://github.com/qingqingqingli/CPP/blob/main/images/inheritance.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
+
+```Superclass``` (parent class) contains all the attributes and behaviours that are common to classes that inherit from it.
+
+**Abstraction**. An inheritance tree can grow quite large. The power of inheritance lies in its abstraction and organization techniques. C++ has multiple-inheritance that multiple parents can exist.
+
+[![superclass](https://github.com/qingqingqingli/CPP/blob/main/images/superclass.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
