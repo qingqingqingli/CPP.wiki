@@ -40,4 +40,5 @@ It is normally better to build some objects with specific tasks rather than buil
 	- The return type of the method
 
 > An example of employee and payroll class
+
 [![class_example](https://github.com/qingqingqingli/CPP/blob/main/images/class_example.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
