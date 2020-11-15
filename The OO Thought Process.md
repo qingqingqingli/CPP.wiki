@@ -91,3 +91,7 @@ One of the major design issues in OO programming is to factor out commonality of
 > An example of superclass
 
 [![superclass](https://github.com/qingqingqingli/CPP/blob/main/images/superclass.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
+
+**Polymorphism**. It is the individual object's responsibility.
+
+Page 42
