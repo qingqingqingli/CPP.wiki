@@ -88,4 +88,6 @@ One of the major design issues in OO programming is to factor out commonality of
 
 **Abstraction**. An inheritance tree can grow quite large. The power of inheritance lies in its abstraction and organization techniques. C++ has multiple-inheritance that multiple parents can exist.
 
+> An example of superclass
+
 [![superclass](https://github.com/qingqingqingli/CPP/blob/main/images/superclass.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
