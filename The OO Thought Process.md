@@ -23,7 +23,7 @@ It is normally better to build some objects with specific tasks rather than buil
 **OO programming**
 
 - The fundamental advantage of OO programming is that the data and the operations that manipulate the data (the code) are both encapsulated in the object
-- For example, when an object is transported across a network, the entire object (including the data and behaviour) goes with it
+- For example when an object is transported across a network, the entire object (including the data and behaviour) goes with it
 - One of the most interesting and powerful advantages of using objects is that the data is part of the package - it is not separated from the code
 
 ## Key concepts
@@ -34,4 +34,10 @@ It is normally better to build some objects with specific tasks rather than buil
 - Getters and setters
 	- The concepts of getters and setters supports the concept of data mining. Because other objects should not directly manipulate data within another object, the getters and setters provide controlled access to an object's data.
 	- Getters and setters are sometimes called accessor methods and mutator methods, respectively
+- Object hiding. We only show the interface of the methods, and not the implementation. The following information is all the user needs to know to effectively use the methods:
+	- The name of the method
+	- The parameters passed to the method
+	- The return type of the method
 
+> An example of employee and payroll class
+[![class_example](https://github.com/qingqingqingli/CPP/blob/main/images/class_example.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
