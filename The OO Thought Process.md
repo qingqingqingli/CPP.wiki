@@ -73,3 +73,13 @@ In all cases, access to attributes within an object should be controlled by the 
 Continuing the example of the square root from the previous section, the user does not care how the square root is calculated—as long as it is the correct answer.
 
 Thus, **the implementation can change, and it will not affect the user’s code**. For example, the company that produces the calculator can change the algorithm (perhaps because it is more efficient) without affecting the result.
+
+**Inheritance**. One of the most powerful features of OO programming is code reuse. OO design allows you to define relationships between classes that facilitate not only code reuse, but also better overall design, by organizing classes and factoring in commonalties of various classes.
+
+Inheritance is a primary means of providing this functionality. Inheritance allows a class to inherit the attributes and methods of another class. This allows creation of brand new classes by abstracting out common attributes and behaviors.
+
+One of the major design issues in OO programming is to factor out commonality of the various classes.
+
+> An example of inheritance
+
+[![inheritance](https://github.com/qingqingqingli/CPP/blob/main/images/inheritance.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
