@@ -16,3 +16,22 @@ It is normally better to build some objects with specific tasks rather than buil
 
 ## Moving from Procedural to Object-Oriented Development
 
+**Procedural programming**
+
+- Procedural programming normally separates the data of a system from the operations that manipulate the data
+
+**OO programming**
+
+- The fundamental advantage of OO programming is that the data and the operations that manipulate the data (the code) are both encapsulated in the object
+- For example, when an object is transported across a network, the entire object (including the data and behaviour) goes with it
+- One of the most interesting and powerful advantages of using objects is that the data is part of the package - it is not separated from the code
+
+## Key concepts
+
+- Object data (attributes)
+- Object behaviour
+	- The behaviour of an object is what the object can do
+- Getters and setters
+	- The concepts of getters and setters supports the concept of data mining. Because other objects should not directly manipulate data within another object, the getters and setters provide controlled access to an object's data.
+	- Getters and setters are sometimes called accessor methods and mutator methods, respectively
+
