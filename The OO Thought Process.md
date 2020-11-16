@@ -82,7 +82,7 @@ One of the major design issues in OO programming is to factor out commonality of
 
 > An example of inheritance
 
-[![inheritance](https://github.com/qingqingqingli/CPP/blob/main/images/inheritance.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
+[![inheritance](https://github.com/qingqingqingli/CPP/blob/main/images/inheritance.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process)
 
 ```Superclass``` (parent class) contains all the attributes and behaviours that are common to classes that inherit from it.
 
@@ -90,7 +90,7 @@ One of the major design issues in OO programming is to factor out commonality of
 
 > An example of superclass
 
-[![superclass](https://github.com/qingqingqingli/CPP/blob/main/images/superclass.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process0)
+[![superclass](https://github.com/qingqingqingli/CPP/blob/main/images/superclass.png)](https://github.com/qingqingqingli/CPP/wiki/The-OO-Thought-Process)
 
 **Polymorphism**. It is the individual object's responsibility.
 
