@@ -1073,9 +1073,9 @@ Destructor called
 
 > [Source link](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1132/handouts/08-C++-Strings.pdf)
 
-- str.length(). Count the number of characters in a string
-- str[]. Use square brackets to access individual characters within a string. No range-checking
-- str.at(int index). Retrieve the character at a position with the benefit of built-in range-checking.
+- ```str.length()```. Count the number of characters in a string
+- ```str[]```. Use square brackets to access individual characters within a string. No range-checking
+- ```str.at(int index)```. Retrieve the character at a position with the benefit of built-in range-checking.
 - ```==``` / ```!=```. Compare two strings for equality
 - ```s1 + s2``` / ```+=```. Appending another string or a single character to the end of a string
 - ```str.find(key)``` / ```str.find(key, n)```. Search within a string for a particular string or character. ```key``` can either be a string or a character. We say the find member function is overloaded to allow more than one usage.
