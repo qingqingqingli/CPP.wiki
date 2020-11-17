@@ -1094,6 +1094,21 @@ Destructor called
 	- To extract entire lines of text
 	- The extraction stops until the delimitation character, or the end of file is reached, or some other error occurs during the input operation
 
+## Static attributes and functions within a class
+
+- **Static attribute**:
+	- There will only be one instance of that variable, no mater how many objects you've instantiated
+	- If one instance changes the variable, the change will be reflected on all instances
+	- Therefore, it does not make sense to refer to the attributes inside an instance, but rather by ```className::attributeName```
+	- It is still different from a global variable because this static attribute is still inside a class
+
+- **Static methods**:
+	- You don't have access to the class instance
+	- A static method can be called without a class instance
+	- Within static methods, you can't refer to a class instance, since you don't have that class instance to refer to
+	- A static methods can not access non static variables, because a static method does not have a class instance
+	- Every non-static method inside a class always gets an instance of the current class as a parameter (this->). Classes are functions with a hidden parameter. A static method does not get that parameter
+
 ---
 ### Resources
 
