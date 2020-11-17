@@ -101,3 +101,46 @@ Student ldefault died
 Student ldefault died
 Student ldefault died
 ```
+
+### references
+
+- References are aliases for existing variables. It is a pointer that is constant and always unreferenced and never void
+
+- References vs. pointer
+	- You can't change where the reference is pointing to. It will always point to the same variable
+	- You can't create a reference and let it point to nothing (uninitialised reference). Because it is constant, you can't point to something else later. But a reference can't point to nothing
+	- Advantage: when you have a reference, you are sure that it's pointing to something
+	- Reference is like a dereferenced pointer. So you don't need to add any symbol to access it
+
+> Example: Simple usage of reference vs. pointer
+
+```C++
+#include <iostream>
+
+int	main()
+{
+	int		numberOfBalls = 42;
+
+	int*	ballsPtr = &numberOfBalls;
+	int&	ballsRef = numberOfBalls;
+	// the reference will be pointing to the variable
+	// from this point on, I can't change what my reference is pointing to
+
+	std::cout << numberOfBalls << " " << *ballsPtr << " " << ballsRef << std::endl;
+
+	*ballsPtr = 21;
+	std::cout << numberOfBalls << std::endl;
+	ballsRef = 84;
+	std::cout << numberOfBalls << std::endl;
+
+	return (0);
+}
+```
+
+> result
+
+```Shell
+42 42 42
+21
+84
+```
