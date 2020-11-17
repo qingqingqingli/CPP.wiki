@@ -45,6 +45,8 @@ int main()
 }
 ```
 
+> Result
+
 ```SHELL
 Student bfubar is born
 Student jfubar is born
@@ -85,6 +87,8 @@ int main()
 	return (0);
 }
 ```
+
+> Result
 
 ```SHELL
 Student ldefault is born
