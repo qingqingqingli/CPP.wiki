@@ -1,8 +1,8 @@
 ## Notion list
 - [Memory allocation](https://github.com/qingqingqingli/CPP/wiki/module01#new-and-delete)
 - [References](https://github.com/qingqingqingli/CPP/wiki/module01#references)
-- [Pointer to members](https://github.com/qingqingqingli/CPP/wiki/module01#pointer-to-member)
-- [File streams](https://github.com/qingqingqingli/CPP/wiki/module01#file-stream)
+- [Pointers to members](https://github.com/qingqingqingli/CPP/wiki/module01#pointers-to-members)
+- [File streams](https://github.com/qingqingqingli/CPP/wiki/module01#file-streams)
 
 ### new and delete
 
