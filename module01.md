@@ -1,7 +1,6 @@
 ## Notion list
 - [Memory allocation](https://github.com/qingqingqingli/CPP/wiki/module01#new-and-delete)
 - [References](https://github.com/qingqingqingli/CPP/wiki/module01#references)
-- [Pointers to members](https://github.com/qingqingqingli/CPP/wiki/module01#pointers-to-members)
 - [File streams](https://github.com/qingqingqingli/CPP/wiki/module01#file-streams)
 
 ### new and delete
@@ -113,6 +112,10 @@ Student ldefault died
 	- Advantage: when you have a reference, you are sure that it's pointing to something
 	- Reference is like a dereferenced pointer. So you don't need to add any symbol to access it
 
+- References are complimentary to pointers but they don't replace pointers. However, you can't have a reference and not initialise it to something. In comparison, using a pointer, you can point it to something that does not exist in the beginning, and change what it points to later
+
+- Pointers are more flexible than references. If something should always exist and never change, use a references. But if it should not always exist and can change, use a pointer
+
 > Example: Simple usage of reference vs. pointer
 
 ```C++
@@ -201,6 +204,121 @@ i like otters
 i like otters and ponies
 ```
 
-### Pointers to members
+> Example: const reference and pointer
+
+```C++
+#include <iostream>
+#include <string>
+
+class Student
+{
+	private:
+		std::string _login;
+
+	public:
+		Student(std::string const & login) : _login(login)
+		{
+		}
+
+		std::string&	getLoginRef()
+		{
+			return this->_login;
+		}
+
+		std::string const & getLoginRefConst() const
+		{
+			return this->_login;
+		}
+
+		std::string*	getLoginPtr()
+		{
+			return &(this->_login);
+		}
+
+		std::string const * getLoginPtrConst() const
+		{
+			return &(this->_login);
+		}
+};
+
+int main()
+{
+	Student 	bob = Student("bfubar");
+	Student const jim = Student("jfubar");
+
+	// use a const function on a non-const variable is not a problem
+	std::cout << bob.getLoginRefConst() << " " << jim.getLoginRefConst() << std::endl;
+	std::cout << *(bob.getLoginPtrConst()) << " " << *(jim.getLoginPtrConst()) << std::endl;
+
+	bob.getLoginRef() = "bobfubar";
+	std::cout << bob.getLoginRefConst() << std::endl;
+
+	*(bob.getLoginPtr()) = "bobbyfubar";
+	std::cout << bob.getLoginRefConst() << std::endl;
+
+	return (0);
+}
+```
+
+> Result
+
+```shell
+bfubar jfubar
+bfubar jfubar
+bobfubar
+bobbyfubar
+```
 
 ### File streams
+
+- Streams that interact with files
+
+- There are different ways to read from an input file stream (ifstream)
+	- ifs.open();
+	- strings > float directly from the buffer, line by line (need to understand more)
+
+- There are also different types of streams, such as:
+	- string streams
+	- i string streams
+	- o string streams
+
+> Example
+
+```C++
+#include <iostream>
+#include <fstream>
+
+int main()
+{
+	//ifstream: input file stream
+	std::ifstream	ifs("numbers");
+	unsigned int	dst;
+	unsigned int	dst2;
+	ifs >> dst >> dst2;
+
+	std::cout << dst << " " << dst2 << std::endl;
+	ifs.close();
+
+	//-------------------------
+	//ofstream: output file stream
+	std::ofstream	ofs("test.out");
+	ofs << "i like ponies a whole damn lot" << std::endl;
+	ofs.close();
+	return (0);
+}
+```
+
+> Result
+
+```shell
+# these come from the numbers from the numbers file
+8 5
+$ cat test.out
+i like ponies a whole damn lot
+```
+
+---
+### Resources
+- [<fstream> references](http://www.cplusplus.com/reference/fstream/)
+- [<iostream> references](http://www.cplusplus.com/reference/iostream/)
+- [<sstream> references](http://www.cplusplus.com/reference/sstream/)
