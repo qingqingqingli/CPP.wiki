@@ -287,7 +287,7 @@ Destructor called
 
 ### initialization list
 
-- Initialization list is used in initializing the data members of a class. The list of members to be initialized is ```indicated with constructor``` as a comma-separated list followed by a colon
+- Initialization list is used in initializing the data members of a class. The list of members to be initialized is indicated with constructor as a ```comma-separated list``` followed by a colon
 
 > Example of initialization list
 
@@ -497,6 +497,7 @@ private:
 #include <iostream>
 #include "Sample.class.hpp"
 
+// this can also be written with initialisation list
 Sample::Sample(void)
 {
 	std::cout << "Constructor called" << std::endl;
@@ -559,7 +560,7 @@ int	main(void)
 
 ```Shell
 Constructor called
-# inside the constructor
+# inside the constructor: can access both private and public attributes / functions
 this->publicFoo = 0
 this->_privateFoo = 0
 Member function publicBar called
@@ -572,9 +573,7 @@ Destructor called
 
 ### encapsulation
 
-- In Object Oriented Programming, encapsulation is defined as binding together the data and the functions that manipulates them
-
-- Encapsulation also leads to data abstration or hiding
+- In Object Oriented Programming, encapsulation is defined as binding together the data and the functions that manipulates them. Encapsulation also leads to data abstration or hiding
 
 - Encapsulation is a means, not an end. Encapsulation is useful only because it yields other things in our software that we care about. In particular, it yields flexibility and robustness
 
@@ -626,7 +625,7 @@ public:
 	~Sample(void);
 
 	int	getFoo(void) const;
-	void	setFoo(int v);
+	void setFoo(int v);
 
 private:
 
@@ -1085,7 +1084,7 @@ Destructor called
 - ```str.substr(start, length)```. Extract substrings. Create new strings by extracting portions of a larger one. This member function does not change the receiver string, as it makes a ```new``` string with a copy of the characters specified.
 - ```str1.insert(start, str2)``` / ```str1.replace(start, length, str2)```. Modify a string by inserting and replacing. These functions do modify the receive string
 - ```C-style string```. Although old-style C char * strings and C++ strings can co-exist in a program, almost all use will be of C++ strings, since they have a much richer set of operations and are less error-prone to work with. However, when working with file streams, it's unavoidable to use C-style string
-- When using ```(std::string str)``` as parameter, it takes a copy from the calling function to the destination function. It is not fast to dynamically allocate a string to create a copy. If you are not going to modify the string, send it as a ```const &```, in this way, it will not create a copy
+- **Important**: When using ```(std::string str)``` as parameter, it takes a copy from the calling function to the destination function. It is not fast to dynamically allocate a string to create a copy. If you are not going to modify the string, send it as a ```const &```, in this way, it will not create a copy
 
 ## Difference between std::cin and getline
 
@@ -1108,7 +1107,7 @@ Destructor called
 	- A static method is called without a class instance and it ```doesn't have access to a class instance```
 	- Within static methods, you ```can't refer to a class instance```, since you don't have that class instance to refer to
 	- A static methods ```can not access non static variables```, because a static method does not have a class instance
-	- In comparison, every non-static method inside a class always gets an instance of the current class as a parameter (this->). Classes are functions with a hidden parameter. A static method does not get that parameter
+	- In comparison, every non-static method inside a class always gets an instance of the current class as a parameter (```this->```). Classes are functions with a hidden parameter. A static method does not get that parameter
 
 ---
 ### Resources

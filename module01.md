@@ -6,7 +6,7 @@
 
 ### new and delete
 
-- ```malloc()``` an object does not work in C++, because it does not call the constructor of the object. Similarly, if you free() an object, it also won't call the destructor
+- ```malloc()``` an object does not work in C++, because it does not call the constructor of the object. Similarly, if you ```free()``` an object, it also won't call the destructor
 - ```new()``` and ```delete()``` use ```malloc()``` and ```free()``` in reality, but they also call the constructor and destructor in an appropriate way
 - ```new()``` does not take parameters. So need to think of ways to initialise values
 
@@ -95,6 +95,7 @@ Student ldefault is born
 Student ldefault is born
 Student ldefault is born
 Student ldefault is born
+Student ldefault is born
 Student ldefault died
 Student ldefault died
 Student ldefault died
@@ -104,7 +105,7 @@ Student ldefault died
 
 ### references
 
-- References are aliases for existing variables. It is a pointer that is constant and always unreferenced and never void
+- References are aliases for existing variables. It is a pointer that is ```constant``` and always ```dereferenced``` and ```never void```
 
 - References vs. pointer
 	- You can't change where the reference is pointing to. It will always point to the same variable
@@ -124,7 +125,7 @@ int	main()
 	int*	ballsPtr = &numberOfBalls;
 	int&	ballsRef = numberOfBalls;
 	// the reference will be pointing to the variable
-	// from this point on, I can't change what my reference is pointing to
+	// from this point on, you can't change what your reference is pointing to
 
 	std::cout << numberOfBalls << " " << *ballsPtr << " " << ballsRef << std::endl;
 
@@ -145,7 +146,7 @@ int	main()
 84
 ```
 
-- Passing parameters by reference
+- **Passing parameters by reference**
 
 > Example
 
