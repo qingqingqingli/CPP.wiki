@@ -6,9 +6,9 @@
 
 ### new and delete
 
-- malloc() an object does not work in C++, because it does not call the constructor of the object. Similarly, if you free() an object, it also won't call the destructor
-- new() and delete() use malloc() and free() in reality, but they also call the constructor and destructor in an appropriate way
-- new() does not take parameters. So need to think of ways to initialise values
+- ```malloc()``` an object does not work in C++, because it does not call the constructor of the object. Similarly, if you free() an object, it also won't call the destructor
+- ```new()``` and ```delete()``` use ```malloc()``` and ```free()``` in reality, but they also call the constructor and destructor in an appropriate way
+- ```new()``` does not take parameters. So need to think of ways to initialise values
 
 > Example 1: Initialise a variable on the stack and heap
 ```C++
