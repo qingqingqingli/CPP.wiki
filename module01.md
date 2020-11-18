@@ -319,6 +319,6 @@ i like ponies a whole damn lot
 
 ---
 ### Resources
-- [<fstream> references](http://www.cplusplus.com/reference/fstream/)
-- [<iostream> references](http://www.cplusplus.com/reference/iostream/)
-- [<sstream> references](http://www.cplusplus.com/reference/sstream/)
+- [fstream references](http://www.cplusplus.com/reference/fstream/)
+- [iostream references](http://www.cplusplus.com/reference/iostream/)
+- [sstream references](http://www.cplusplus.com/reference/sstream/)
