@@ -116,6 +116,17 @@ Student ldefault died
 
 - Pointers are more flexible than references. If something should always exist and never change, use a references. But if it should not always exist and can change, use a pointer
 
+- Pointers and references are essentially the same thing, regarding how the computer will do with them
+
+- **Reference**
+	- A way for us to reference an existing variable. But pointer can be pointing to a non-existing address
+	- References are not new variables. they don't really occupy memory or have storage
+	- ```int&``` ref = a; & is part of the type. We actually created an alias
+	- When you pass a value to a function, you are passing a copy of the value. For the destination function to change the value, you need to pass the memory address of that variable (using a reference or a pointer)
+	- ```*value++```; Because of the order of operation, it will increment first and then dereference it. What's correct is to dereference first and increment it later - ```(*value)++```
+	- If you can, use reference and it will make the source code looks cleaner
+	- Once you define a reference, you can't change what a reference is
+
 > Example: Simple usage of reference vs. pointer
 
 ```C++
@@ -315,6 +326,40 @@ int main()
 8 5
 $ cat test.out
 i like ponies a whole damn lot
+```
+
+### pointers
+
+- Pointers are extremely important for managing and manipulating memory
+
+- **A pointer is an integer that stores a memory address**. It is the address of where that specific memory is.
+
+- The types of that pointer do not matter. It only indicates the type of data that's presumably holding. It's something we write to make our lives easier syntatically. Type does not change what a pointer is
+
+- Pointing to an invalid memory address (like 0) is perfectly fine for pointer
+
+- When putting ```&``` before a variable, we are asking the address of that variable
+
+- Dereferencing (*ptr) means accessing the data. In this way, you can write to or read from the data
+
+- Pointers themselves are also variables and stored in memory
+
+> Example: Pointer is an integer that holds a memory address
+
+```C++
+int main()
+{
+	// allocate 8 chars
+	// point the pointer buffer to the beginning of the array
+	char* buffer = new char[8];
+	memset(buffer, 0, 8);
+
+	// pointer to pointer
+	char** ptr = &buffer;
+
+	delete[] buffer;
+	return (0)
+}
 ```
 
 ---
