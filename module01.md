@@ -1,5 +1,6 @@
 ## Notion list
-- [Memory allocation](https://github.com/qingqingqingli/CPP/wiki/module01#new-and-delete)
+- [new and delete](https://github.com/qingqingqingli/CPP/wiki/module01#new-and-delete)
+- [stack vs heap memory]()
 - [References](https://github.com/qingqingqingli/CPP/wiki/module01#references)
 - [File streams](https://github.com/qingqingqingli/CPP/wiki/module01#file-streams)
 
@@ -100,6 +101,50 @@ Student ldefault died
 Student ldefault died
 Student ldefault died
 Student ldefault died
+```
+
+### stack vs heap memory
+
+- Both of these memories locate in the RAM. The way the memory will be assigned is different
+
+- **Stack**
+    - Has predefined size (around 2GB)
+    - When we want to use stack memory, the stack pointer moves and allocate the size of the memory that we want, and return the stack pointer. So the values we assign on stack will be close to each other and be assigned backwards. A stack memory allocation is one CPU instruction and very fast
+    - Once the scope in which you allocated that stack memory ends, all the memory allocated in the stack will be reclaimed
+    - Stack overflow happens when all the memory in the stack has been allocated, in which case further allocations begin overflowing into other sections of memory
+    - If you can allocate on the stack, choose stack
+
+- **Heap**
+    - Has a predefined size but it can grow
+    - Use ```new()``` keyword to allocate on the heap
+    - Sequential memory requests may not result in sequential memory addresses being allocated
+    - The heap allocated memory needs to be manually freed
+    - Dynamically allocated memory must be accessed through a pointer. Dereferencing a pointer is slower than accessing a variable directly
+
+``` C++
+class Vector
+{
+    float x, y, z;
+}
+
+int main()
+{
+    //allocate on the stack
+    int value = 5;
+    int array[5];
+    Vector vector;
+
+    // allocate on the heap
+    int* hvalue = new int;
+    hvalue = 5;
+    int* harray = new int[5];
+    Vector* hvector = new Vector();
+
+    // need to delete() all the new() allocation
+    delete hvalue;
+    delete[] harray;
+    delete hvector;
+}
 ```
 
 ### references
@@ -367,3 +412,14 @@ int main()
 - [fstream references](http://www.cplusplus.com/reference/fstream/)
 - [iostream references](http://www.cplusplus.com/reference/iostream/)
 - [sstream references](http://www.cplusplus.com/reference/sstream/)
+- [stack vs heap memory in C++](https://www.youtube.com/watch?v=wJ1L2nSIV1s)
+- [the stack and the heap](https://www.learncpp.com/cpp-tutorial/79-the-stack-and-the-heap/)
+- Other resources
+    - https://www.geeksforgeeks.org/stack-vs-heap-memory-allocation/
+    - https://stackoverflow.com/questions/5836309/stack-memory-vs-heap-memory
+    - https://gribblelab.org/CBootCamp/7_Memory_Stack_vs_Heap.html
+    - https://www.modernescpp.com/index.php/strategies-for-the-allocation-of-memory
+    - https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms/Requiring_or_Prohibiting_Heap-based_Objects
+    - https://www.tutorialspoint.com/cplusplus/cpp_dynamic_memory.htm
+   
+    
