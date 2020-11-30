@@ -16,7 +16,7 @@
 - [pointers to members](https://github.com/qingqingqingli/CPP/wiki/Module00#pointers-to-members)
 - [C++ string](https://github.com/qingqingqingli/CPP/wiki/Module00#c-strings)
 - [Difference between std::cin and getline](https://github.com/qingqingqingli/CPP/wiki/Module00#difference-between-stdcin-and-getline)
-- [Static attributes and functions within a class](https://github.com/qingqingqingli/CPP/wiki/Module00#static-attributes-and-functions-within-a-class)
+- [Static attributes & functions within a class](https://github.com/qingqingqingli/CPP/wiki/Module00#static-attributes-and-functions-within-a-class)
 
 ### namespaces
 
@@ -1092,7 +1092,7 @@ Destructor called
 	- To extract entire lines of text
 	- The extraction stops until the delimitation character, or the end of file is reached, or some other error occurs during the input operation
 
-## Static attributes and functions within a class
+## Static attributes & functions within a class
 
 - **Static attribute**:
 	- There will only be ```one instance of that variable```, no mater how many objects you've instantiated. If one instance changes the variable, the change will be reflected on all instances
