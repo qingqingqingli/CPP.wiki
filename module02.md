@@ -1,9 +1,11 @@
 ## Table of content
-- [Ad-hoc polymorphism]()
-- [Operators overload]()
-- [Canonical classes]()
+- [Ad-hoc polymorphism / function overload](https://github.com/qingqingqingli/CPP/wiki/module02#ad-hoc-polymorphism-function-overloading)
+- [Operators overload](https://github.com/qingqingqingli/CPP/wiki/module02#operator-overload)
+- [Canonical classes](https://github.com/qingqingqingli/CPP/wiki/module02#canonical-form)
+- [Copy constructor](https://github.com/qingqingqingli/CPP/wiki/module02#copy-constructor)
+- [Fixed point numbers](https://github.com/qingqingqingli/CPP/wiki/module02#fixed-point-numbers)
 
-### Ad-hoc polymorphism (function overloading)
+### Ad-hoc polymorphism / function overload
 - Function overloading is a C++ principle, which allows you to **define many functions having the same name, but accepting different parameters**
 - It is not just for class member functions, but also works on any function. The principle is that you have an ```one-and-only``` function name and different parameters for every overload. This will allow you to specialise the process of a function based on its parameters
 
@@ -90,7 +92,7 @@ Destructor called
     * Comparison operators
     * Logical operators
     * Bitwise operators
-   
+
 * Operators overview
     [![overview operators](https://github.com/qingqingqingli/CPP/blob/main/images/overview_operators.png)](https://github.com/qingqingqingli/CPP/wiki/Module02)
 
@@ -320,12 +322,12 @@ Destructor called
 
 * The use of fixed point data type is used widely in digital signal processing (DSP) and game applications, where performance is sometimes more important then precision. Fixed point arithmetic is much faster than floating point arithmetic
 
-* **Binary point**. The key to represent fractional numbers is the concept of binary point. It acts as a divider between the integer and the fractional part of a number. 
+* **Binary point**. The key to represent fractional numbers is the concept of binary point. It acts as a divider between the integer and the fractional part of a number.
 
 * **Fixed point numbers are indeed a close relative to integer representation. The two only differs in the position of binary point.** In fact, you might even consider integer representation as a "special case" of fixed point numbers, where the binary point is at position 0. All the arithmetic operations a computer can operate on integer can therefore be applied to fixed point number as well.0
-  
+
 * Therefore, the benefit of fixed point arithmetic is that **they are as straight-forward and efficient as integers arithmetic in computers**. We can reuse all the hardware built to for integer arithmetic to perform real numbers arithmetic using fixed point representation. In other word, fixed point arithmetic comes for free on computers.
-  
+
 * **The disadvantage of fixed point number, is than of course the loss of range and precision when compare with floating point number representations.** For example, in a ```fixed<8,1>``` representation, our fractional part is only precise to a quantum of ```0.5```. We cannot represent number like ```0.75```. We can represent ```0.75``` with ```fixed<8,2>```, but then we loose range on the integer part.
 
 * **The idea behind fixed-point arithmetic is that you store the values multiplied by a certain amount, use the multiplied values for all calculus, and divide it by the same amount when you want the result.** The purpose of this technique is to use integer arithmetic (int, long...) while being able to represent fractions.
