@@ -1,12 +1,20 @@
 ## Table of content
+
 - [New and delete](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#new-and-delete)
 - [Stack vs heap memory](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#stack-vs-heap-memory)
+- [Pointers](https://github.com/qingqingqingli/CPP/wiki/Module01#pointers)
 - [References](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#references)
-- [File streams](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#file-streams)
-- [Pointers](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#pointers)
 - [Lifetime](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#lifetime)
 - [Scope](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#scope)
 - [Constant class instance in another class](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#constant-class-instance-in-another-class)
+- [Destructor called without a constructor](https://github.com/qingqingqingli/CPP/wiki/Module01#destructor-called-without-a-constructor)
+- [Streams](https://github.com/qingqingqingli/CPP/wiki/Module01#streams)
+- [Data transfer modes](https://github.com/qingqingqingli/CPP/wiki/Module01#data-transfer-modes)
+- [Text mode operations](https://github.com/qingqingqingli/CPP/wiki/Module01#text-mode-operations)
+- [Advantages of using streams](https://github.com/qingqingqingli/CPP/wiki/Module01#advantages-of-using-streams)
+- [File streams](https://github.com/qingqingqingli/CPP/wiki/Module01#file-streams)
+- [Creating file objects](https://github.com/qingqingqingli/CPP/wiki/Module01#creating-file-objects)
+
 
 ### New and delete
 
@@ -369,13 +377,13 @@ bobbyfubar
 
 - **Static**: A static variable is stored in the data segment of the ```object file``` of a program. Its lifetime is the entire duration of the program's execution.
 - **Automatic**: An automatic variable has a lifetime that begins when program execution enters the function or statement block or compound, and ends when execution leaves the block. Automatic variables are stored in a "function call stack".
-- **Dynamic**. The lifetime of a dynamic object begins when memory is allocated for the object (e.g., after calling ```malloc()``` or ```new()```), and ends when memory is deallocated (e.g., after calling ```free()``` or ```delete()```). Dynamic objects are stored in "the heap".  
+- **Dynamic**. The lifetime of a dynamic object begins when memory is allocated for the object (e.g., after calling ```malloc()``` or ```new()```), and ends when memory is deallocated (e.g., after calling ```free()``` or ```delete()```). Dynamic objects are stored in "the heap".
 
 ### Scope
 
 > [resource link](https://www.csee.umbc.edu/~chang/cs202.f15/Lectures/modules/m05-scope/slides.php?print)
 
-C/C++ use lexical scoping. The scope of a declaration is the part of the program for which the declaration is in effect. 
+C/C++ use lexical scoping. The scope of a declaration is the part of the program for which the declaration is in effect.
 
 - **Local scope**: visible within functions or statement block from point of declaration until the end of the block
 - **Class scope**: seen by class members
@@ -385,11 +393,11 @@ C/C++ use lexical scoping. The scope of a declaration is the part of the program
 
 ### Constant class instance in another class
 
-In a class, you can have a class attribute of another class. Defining it as ```constant``` means you can't modify it after initialization. 
+In a class, you can have a class attribute of another class. Defining it as ```constant``` means you can't modify it after initialization.
 
 To make sure the instance has the same lifetime as the class:
 - If you declare the instance in the heap, you have to delete it at an appropriate time
-- If you declare the instance in the stack, it's gonna die after leaving the scope 
+- If you declare the instance in the stack, it's gonna die after leaving the scope
 
 ### Destructor called without a constructor
 
@@ -409,7 +417,7 @@ To make sure the instance has the same lifetime as the class:
 
 ### Data transfer modes
 
-- There are two modes for transferring data to and from a stream: text mode and binary mode. 
+- There are two modes for transferring data to and from a stream: text mode and binary mode.
 - In ```text``` mode, the data is interpreted as a sequence of characters that is usually organized as one or more lines terminated by the newline character ```'\n'```. Different systems interpret the newline character differently. In Unix system, it remains a single character
 - In ```binary``` mode, there is no transformation of data. The original bytes are transferred between memory and the stream without conversion
 
@@ -429,8 +437,8 @@ To make sure the instance has the same lifetime as the class:
 	- ```std::cout``` : standard output stream
 	- ```std::cerr``` : unbuffered standard error stream (data is written immediately to the output device)
 	- ```std::clog``` : buffered standard error stream (data will only be written when the buffer is full)
-	
-- In principle, an input stream can be any serial source of data, but it's typically a disk file or the keyboard. 
+
+- In principle, an input stream can be any serial source of data, but it's typically a disk file or the keyboard.
 
 ### File streams
 
@@ -439,7 +447,7 @@ To make sure the instance has the same lifetime as the class:
     - An ```istream``` object represents a file input stream so you can only read it
     - An ```ofstream``` object represents a file output stream that you can only write to it
     - An ```fstream``` is a file stream that you can read or write
-   
+
 - You can associate a file stream object with a physical file when you create it. You can also create a file stream object that isn't assciated with a file, and then call a function member to establish the connection with a specific file
 
 - In order to read or write a file, you must "open" the file; this attaches the file to your program via the operating system with a set of permissions that determine what you can do with it. If you create a file stream object with an initial association to a file, the file is opened and available for use immediately
