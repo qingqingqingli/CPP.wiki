@@ -2,7 +2,7 @@
 
 - [New and delete](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#new-and-delete)
 - [Stack vs heap memory](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#stack-vs-heap-memory)
-- [Pointers](https://github.com/qingqingqingli/CPP/wiki/Module01#pointers)
+- [Pointers](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#pointers)
 - [References](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#references)
 - [Lifetime](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#lifetime)
 - [Scope](https://github.com/qingqingqingli/CPP/blob/main/wiki/module01.md#scope)
