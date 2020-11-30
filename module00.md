@@ -65,7 +65,7 @@ int	main(void){
 
 ```
 
-> Output
+> *Output*
 ```shell
 gl_var:			[1]
 f():			[2]
@@ -179,7 +179,7 @@ int	main(void)
 }
 ```
 
-- Output
+> *Output*
 
 ```shell
 Constructor called
@@ -270,7 +270,7 @@ int	main(void)
 }
 ```
 
-- Output
+> *Output*
 
 ```Shell
 Constructor called
@@ -341,7 +341,7 @@ int	main(void)
 }
 ```
 
-- Output
+> *Output*
 
 ```Shell
 Constructor called
@@ -436,7 +436,7 @@ int main() {
 }
 ```
 
-- Output
+> *Output*
 
 ```Shell
 this->pi = 3.14
@@ -552,7 +552,7 @@ int	main(void)
 }
 ```
 
-- Output
+> *Output*
 
 ```Shell
 Constructor called
@@ -688,7 +688,7 @@ int	main(void)
 }
 ```
 
-- output
+> *Output*
 
 ```Shell
 Constructor called
@@ -803,7 +803,7 @@ int	main(void)
 }
 ```
 
-- Output
+> *Output*
 
 ```Shell
 Constructor called
@@ -951,7 +951,7 @@ int main(void)
 }
 ```
 
-- Output
+> *Output*
 
 ```Shell
 Number of instances = 0
