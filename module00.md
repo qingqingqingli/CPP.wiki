@@ -5,12 +5,13 @@
 - [class & instance](https://github.com/qingqingqingli/CPP/wiki/Module00#class--instance)
 - [member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#member-attributes--functions)
 - [this pointer](https://github.com/qingqingqingli/CPP/wiki/Module00#this-pointer-the-self-keyword)
+- [initialization list](https://github.com/qingqingqingli/CPP/wiki/Module00#initialization-list)
 - [const](https://github.com/qingqingqingli/CPP/wiki/Module00#const)
 - [visibility](https://github.com/qingqingqingli/CPP/wiki/Module00#visibility)
 - [encapsulation](https://github.com/qingqingqingli/CPP/wiki/Module00#encapsulation)
 - [class vs struct](https://github.com/qingqingqingli/CPP/wiki/Module00#class-vs-struct)
-- [accessors](https://github.com/qingqingqingli/CPP/wiki/Module00#accessors-getters)
-- [comparison](https://github.com/qingqingqingli/CPP/wiki/Module00#comparison)
+- [accessors(getters)](https://github.com/qingqingqingli/CPP/wiki/Module00#accessors-getters)
+- [structural vs. physical comparison](https://github.com/qingqingqingli/CPP/wiki/Module00#comparison)
 - [non member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#non-member-attributes--functions)
 - [pointers to members](https://github.com/qingqingqingli/CPP/wiki/Module00#pointers-to-members)
 - [C++ string](https://github.com/qingqingqingli/CPP/wiki/Module00#c-strings)
@@ -698,7 +699,7 @@ instance.getFoo() = 42
 Destructor called
 ```
 
-### comparison
+### structural vs. physical comparison
 
 - There are ```structural``` equality and ```physical``` equality
 	- ```Structural``` equality means that two objects have equivalent content
