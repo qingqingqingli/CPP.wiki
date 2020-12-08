@@ -1,10 +1,10 @@
 ## Table of content
-- [inheritance introduction]()
-- [inheritance in classes]()
-- ["is a" test and "has a" test]()
-- [access specifier (base class & class members)]()
-- [multiple inheritance]()
-- [The diamond problem]()
+- [inheritance introduction](https://github.com/qingqingqingli/CPP/wiki/Module03#inheritance-introduction)
+- [inheritance in classes](https://github.com/qingqingqingli/CPP/wiki/Module03#inheritance-in-classes)
+- ["is a" test and "has a" test](https://github.com/qingqingqingli/CPP/wiki/Module03#is-a-test-and-has-a-test)
+- [access specifier (base class & class members)](https://github.com/qingqingqingli/CPP/wiki/Module03#access-specifier-base-class--class-members)
+- [multiple inheritance](https://github.com/qingqingqingli/CPP/wiki/Module03#multiple-inheritance)
+- [The diamond problem](https://github.com/qingqingqingli/CPP/wiki/Module03#the-diamond-problem)
 
 ### inheritance introduction
 
