@@ -1,8 +1,14 @@
 ## Table of contents
-- [Sub-typing polymorphism]()
-- [abstract classes]()
-- [Operator overload]()
-- [Polymorphism]()
+- [Sub-typing polymorphism](https://github.com/qingqingqingli/CPP/wiki/module04#sub-typing-polymorphism)
+- [abstract classes](https://github.com/qingqingqingli/CPP/wiki/module04#abstract-classes)
+- [Operator overload](https://github.com/qingqingqingli/CPP/wiki/module04#operator-overloading)
+- [Polymorphism](https://github.com/qingqingqingli/CPP/wiki/module04#polymorphism-%E5%A4%9A%E6%80%81)
+- [Virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#virtual-functions-virtual-keyword)
+- [Interface & pure virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#interface--pure-virtual-functions-virtual-keyword---0)
+- [Shallow vs Deep Copies](https://github.com/qingqingqingli/CPP/wiki/module04#shallow-vs-deep-copies)
+- [copy constructor](https://github.com/qingqingqingli/CPP/wiki/module04#copy-constructor)
+- [resources](https://github.com/qingqingqingli/CPP/wiki/module04#resources)
+
 
 ### Sub-typing polymorphism
 
@@ -183,12 +189,12 @@ void Warrior::attack(const std::string &target)
 // it will force all objects inheriting from this class to have certain behaviours
 // it's very useful when you develop with other people
 // other people can do whatever they want with these functions, but they know how you will use them
-//class ICoffeeMaker
-//{
-//public:
-//	virtual void fillWatertank(IWaterSource * src) = 0;
-//	virtual Icoffee* makeCoffee(std::string const & type) = 0;
-//};
+// class ICoffeeMaker
+// {
+// public:
+// 	virtual void fillWatertank(IWaterSource * src) = 0;
+// 	virtual Icoffee* makeCoffee(std::string const & type) = 0;
+// };
 
 int main()
 {
@@ -199,7 +205,7 @@ int main()
 
 	a->sayHello("students");
 	a->attack("roger");
-	
+
 	return 0;
 }
 ```
@@ -210,27 +216,27 @@ There are three ways to define operator overloading:
 - **Member function**
   - A popular way to overload functions. As it is more of the spirit of object oriented programming and is a bit more efficient since the definition can directly reference member variables.
   - Since the operator is applied on a existing class object, the number of parameters to the operator is one less
-    
+
 - **Non-member function**
   - The function is defined outside of the class definition
   - All operands involved in the operator become the parameters. Binary operators can have 2 parameters and unary operators have 1 parameter
   - Operator cannot access private members in the parameters objects
-    
+
 - **Friend function**
     - Friend functions are declared within a class, but they are NOT class methods
     - A friend function is a regular function which has a privilege to access private members in the parameter objects
-    
-**Positional**
-    - Even though there are three ways to overload operators, they're called the same way. The parameters to the operators are **positional**: the order of the parameters does matter. 
-    - So for operators whose 1st argument is not a class object, you must write them as friend or nonmember functions. 
 
-**Automatic type promotion**. 
-  - If an operator is expecting a class object but received a different type, if there's a constructor in the class which can convert it to the class, the conversion / promotion is automatically applied by the compiler.  
+**Positional**
+    - Even though there are three ways to overload operators, they're called the same way. The parameters to the operators are **positional**: the order of the parameters does matter.
+    - So for operators whose 1st argument is not a class object, you must write them as friend or nonmember functions.
+
+**Automatic type promotion**.
+  - If an operator is expecting a class object but received a different type, if there's a constructor in the class which can convert it to the class, the conversion / promotion is automatically applied by the compiler.
 
 **Rules on overloading operators**
 - The following operator can only be overloaded as member functions: =, [], -> and ().
 - The following operator cannot be overloaded: the dot operator (.), the scope resolution operator (::), sizeof, ?: and .*.
-- You cannot create a new operator. 
+- You cannot create a new operator.
 - You cannot change the number of arguments that an operator takes.
 - You cannot change the precedence of an operator.
 - An overloaded operator cannot have default arguments.
@@ -243,20 +249,23 @@ There are three ways to define operator overloading:
     - Compile time polymorphism (early binding / static polymorphism) - static in nature
     - Runtime polymorphism (late binding / dynamic polymorphism)
 
-[![polymorphism](https://github.com/qingqingqingli/CPP/blob/main/images/polymorphism.png)](https://github.com/qingqingqingli/CPP/wiki/Module03)
+[![polymorphism](https://github.com/qingqingqingli/CPP/blob/main/images/polymorphism.png)](https://github.com/qingqingqingli/CPP/wiki/Module04)
 
 ### Virtual functions (virtual keyword)
 
-- By marking the function in the base class as ```virtual```, you have the possibility of overriding this function in the derived class. This is key to allow polymorphism to work. 
+- By marking the function in the base class as ```virtual```, you have the possibility of overriding this function in the derived class. This is key to allow polymorphism to work.
 - **Runtime cost for virtual functions**
   - Additional memory is required to store the V table, which allows us to dispatch to the correct function
   - Every time when we call a virtual function, we need to go through the V table to determine which function to map to use
-  
+
+[![virtual functions](https://github.com/qingqingqingli/CPP/blob/main/images/virtual_functions.png)](https://github.com/qingqingqingli/CPP/wiki/Module04)
+
+
 ### Interface & pure virtual functions (virtual keyword + "= 0")
 
 - "= 0" makes a virtual function a pure virtual function
 
-- It allows us to define a function in the base class that does not have an implementation, and force subclasses to implement that function 
+- It allows us to define a function in the base class that does not have an implementation, and force subclasses to implement that function
 
 - An interface only contains unimplemented methods and acts as a template. It also makes it impossible to instantiate that class. We must instantiate a subclass that has the functions implemented. A derived class can only be instantiated when it implements all of the pure virtual functions
 
@@ -271,15 +280,15 @@ There are three ways to define operator overloading:
 - **If an object has pointers to dynamically allocated memory, and the dynamically allocated memory needs to be copied when the original object is copied, then a deep copy is required.**
 
 - A class that requires deep copies generally needs:
-      - A **constructor** to either make an initial allocation or set the pointer to NULL. 
-      - A **destructor** to delete the dynamically allocated memory. 
+      - A **constructor** to either make an initial allocation or set the pointer to NULL.
+      - A **destructor** to delete the dynamically allocated memory.
       - A **copy constructor** to make a copy of the dynamically allocated memory.
       - An **overloaded assignment** operator to make a copy of the dynamically allocated memory.
 
-# copy constructor
+### copy constructor
 
 - The best practice is to use assignation operation inside the copy constructor, so there's no duplication
-- It is important to remember that the copy constructor is a constructor : it initialises data i.e you have to initialise const attributes and call parent classes' constructors in it. Don't remember to initialise values. 
+- It is important to remember that the copy constructor is a constructor : it initialises data i.e you have to initialise const attributes and call parent classes' constructors in it. Don't remember to initialise values.
 
 ### resources
 - [operator overloading](https://condor.depaul.edu/ntomuro/courses/262/notes/lecture3.html)
