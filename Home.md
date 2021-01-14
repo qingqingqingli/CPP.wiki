@@ -10,3 +10,4 @@ Welcome to the CPP wiki! This Wiki contains my learnings on the CPP modules.
 * [module01](https://github.com/qingqingqingli/CPP/wiki/Module01)
 * [module02](https://github.com/qingqingqingli/CPP/wiki/Module02)
 * [module03](https://github.com/qingqingqingli/CPP/wiki/Module03)
+* [module04](https://github.com/qingqingqingli/CPP/wiki/Module04)
