@@ -1,11 +1,11 @@
 ## Table of contents
-- [Sub-typing polymorphism](https://github.com/qingqingqingli/CPP/wiki/module04#sub-typing-polymorphism)
+- [sub-typing polymorphism](https://github.com/qingqingqingli/CPP/wiki/module04#sub-typing-polymorphism)
 - [abstract classes](https://github.com/qingqingqingli/CPP/wiki/module04#abstract-classes)
-- [Operator overload](https://github.com/qingqingqingli/CPP/wiki/module04#operator-overloading)
-- [Polymorphism](https://github.com/qingqingqingli/CPP/wiki/module04#polymorphism-%E5%A4%9A%E6%80%81)
-- [Virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#virtual-functions-virtual-keyword)
-- [Interface & pure virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#interface--pure-virtual-functions-virtual-keyword---0)
-- [Shallow vs Deep Copies](https://github.com/qingqingqingli/CPP/wiki/module04#shallow-vs-deep-copies)
+- [operator overload](https://github.com/qingqingqingli/CPP/wiki/module04#operator-overloading)
+- [polymorphism](https://github.com/qingqingqingli/CPP/wiki/module04#polymorphism-%E5%A4%9A%E6%80%81)
+- [virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#virtual-functions-virtual-keyword)
+- [interface & pure virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#interface--pure-virtual-functions-virtual-keyword---0)
+- [shallow vs deep Copies](https://github.com/qingqingqingli/CPP/wiki/module04#shallow-vs-deep-copies)
 - [copy constructor](https://github.com/qingqingqingli/CPP/wiki/module04#copy-constructor)
 - [resources](https://github.com/qingqingqingli/CPP/wiki/module04#resources)
 
