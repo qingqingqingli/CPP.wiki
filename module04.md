@@ -7,11 +7,12 @@
 - [interface & pure virtual functions](https://github.com/qingqingqingli/CPP/wiki/module04#interface--pure-virtual-functions-virtual-keyword---0)
 - [shallow vs deep Copies](https://github.com/qingqingqingli/CPP/wiki/module04#shallow-vs-deep-copies)
 - [copy constructor](https://github.com/qingqingqingli/CPP/wiki/module04#copy-constructor)
+- [coplien form](https://github.com/qingqingqingli/CPP/wiki/Module04#coplien-form)
+- [virtual member function](https://github.com/qingqingqingli/CPP/wiki/Module04#virtual-member-function)
+- [virtual destructor](https://github.com/qingqingqingli/CPP/wiki/Module04#virtual-destructor)
+- [label virtual](https://github.com/qingqingqingli/CPP/wiki/Module04#label-virtual)
 - [resources](https://github.com/qingqingqingli/CPP/wiki/module04#resources)
-- [coplien form]()
-- [virtual member function]()
-- [virtual destructor]()
-- [label virtual]()
+
 
 
 ### Sub-typing polymorphism
