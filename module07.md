@@ -1,7 +1,10 @@
 ## Table of contents
-- [introduction to templates]()
-- [From C - parametric macros]()
-- []()
+- [Introduction to templates](https://github.com/qingqingqingli/CPP/wiki/Module07#introduction-to-templates)
+- [From C - parametric macros](https://github.com/qingqingqingli/CPP/wiki/Module07#from-c---parametric-macros)
+- [Templates](https://github.com/qingqingqingli/CPP/wiki/Module07#templates)
+- [Default types](https://github.com/qingqingqingli/CPP/wiki/Module07#default-types)
+- [template specialization](https://github.com/qingqingqingli/CPP/wiki/Module07#template-specialization)
+- [resources](https://github.com/qingqingqingli/CPP/wiki/Module07#resources)
 
 ### introduction to templates
 
