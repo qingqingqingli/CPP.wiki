@@ -5,10 +5,10 @@
 - [std::list](https://github.com/qingqingqingli/CPP/wiki/module08#stdlist)
 - [std::map](https://github.com/qingqingqingli/CPP/wiki/module08#stdmap)
 - [std::stack](https://github.com/qingqingqingli/CPP/wiki/module08#stdstack)
-- [iterators](https://github.com/qingqingqingli/CPP/wiki/module08#iterators)
-- []()
-- []()
-- []()
+- [Iterators](https://github.com/qingqingqingli/CPP/wiki/module08#iterators)
+- [Iterator adapters](https://github.com/qingqingqingli/CPP/wiki/module08#iterator-adapters)
+- [Algorithms](https://github.com/qingqingqingli/CPP/wiki/module08#algorithms)
+- [Resources](https://github.com/qingqingqingli/CPP/wiki/module08#resources)
 
 ### Intro to STL containers
 
