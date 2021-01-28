@@ -4,6 +4,7 @@
 - [Canonical classes](https://github.com/qingqingqingli/CPP/wiki/module02#canonical-form)
 - [Copy constructor](https://github.com/qingqingqingli/CPP/wiki/module02#copy-constructor)
 - [Fixed point numbers](https://github.com/qingqingqingli/CPP/wiki/module02#fixed-point-numbers)
+- [Resources](https://github.com/qingqingqingli/CPP/wiki/Module02#resources)
 
 ### Ad-hoc polymorphism / function overload
 - Function overloading is a C++ principle, which allows you to **define many functions having the same name, but accepting different parameters**

@@ -13,7 +13,7 @@
 - [Explicit keyword](https://github.com/qingqingqingli/CPP/wiki/Module06#explicit-keyword)
 - [Converting between pointers to class objects](https://github.com/qingqingqingli/CPP/wiki/Module06#converting-between-pointers-to-class-objects)
 - [The need for virtual destructors](https://github.com/qingqingqingli/CPP/wiki/Module06#the-need-for-virtual-destructors)
-- [resources](https://github.com/qingqingqingli/CPP/wiki/Module06#resources)
+- [Resources](https://github.com/qingqingqingli/CPP/wiki/Module06#resources)
 
 ### Introduction
 

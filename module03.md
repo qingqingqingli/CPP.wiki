@@ -5,6 +5,8 @@
 - [access specifier (base class & class members)](https://github.com/qingqingqingli/CPP/wiki/Module03#access-specifier-base-class--class-members)
 - [multiple inheritance](https://github.com/qingqingqingli/CPP/wiki/Module03#multiple-inheritance)
 - [The diamond problem](https://github.com/qingqingqingli/CPP/wiki/Module03#the-diamond-problem)
+- [Resources](https://github.com/qingqingqingli/CPP/wiki/Module03#resources)
+
 
 ### inheritance introduction
 

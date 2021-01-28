@@ -14,6 +14,7 @@
 - [Advantages of using streams](https://github.com/qingqingqingli/CPP/wiki/Module01#advantages-of-using-streams)
 - [File streams](https://github.com/qingqingqingli/CPP/wiki/Module01#file-streams)
 - [Creating file objects](https://github.com/qingqingqingli/CPP/wiki/Module01#creating-file-objects)
+- [Resources](https://github.com/qingqingqingli/CPP/wiki/Module01#resources)
 
 
 ### New and delete

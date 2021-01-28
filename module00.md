@@ -15,8 +15,8 @@
 - [non member attributes & functions](https://github.com/qingqingqingli/CPP/wiki/Module00#non-member-attributes--functions)
 - [pointers to members](https://github.com/qingqingqingli/CPP/wiki/Module00#pointers-to-members)
 - [C++ string](https://github.com/qingqingqingli/CPP/wiki/Module00#c-strings)
-- [Difference between std::cin and getline](https://github.com/qingqingqingli/CPP/wiki/Module00#difference-between-stdcin-and-getline)
-- [Static attributes & functions within a class](https://github.com/qingqingqingli/CPP/wiki/Module00#static-attributes-and-functions-within-a-class)
+- [difference between std::cin and getline](https://github.com/qingqingqingli/CPP/wiki/Module00#difference-between-stdcin-and-getline)
+- [static attributes & functions within a class](https://github.com/qingqingqingli/CPP/wiki/Module00#static-attributes-and-functions-within-a-class)
 
 ### namespaces
 
