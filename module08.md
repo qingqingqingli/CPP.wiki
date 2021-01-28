@@ -1,7 +1,12 @@
 ## Table of contents
-- [STL containers]()
-- [Algorithms]()
-- [resource]()
+- [Intro to STL containers](https://github.com/qingqingqingli/CPP/wiki/module08#intro-to-stl-containers)
+- [STL containers overview](https://github.com/qingqingqingli/CPP/wiki/module08#stl-containers-overview)
+- [std::vector](https://github.com/qingqingqingli/CPP/wiki/module08#stdvector)
+- [std::list](https://github.com/qingqingqingli/CPP/wiki/module08#stdlist)
+- [std::map](https://github.com/qingqingqingli/CPP/wiki/module08#stdmap)
+- [std::stack](https://github.com/qingqingqingli/CPP/wiki/module08#stdstack)
+- [iterators](https://github.com/qingqingqingli/CPP/wiki/module08#iterators)
+- []()
 - []()
 - []()
 
@@ -186,7 +191,7 @@ deque<int>::iterator itr = d.begin();
       - The extra work may be a little or a lot, but it certainly can't be less than zero, compared to a preincrement, which can simply perform the incrementing and then return the just-altered value -- no copying // saving // etc necessary.
       - So, **unless you specifically MUST have postincrement (because you're using the "value before increment" in some way), you should always use preincrement instead**.
 
-### iterator Adapters
+### iterator adapters
 
 - Sometimes we need to form different types of iterators. They act like iterators (can be dereferenced with ```*``` and can be advanced with ```++```). However, they don't actually point to elements of a container.
 
